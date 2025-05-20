@@ -1,9 +1,14 @@
+import { BrowserRouter } from 'react-router-dom';
+import { PrimeReactProvider } from 'primereact/api';
+import Routes from './routes/Routes';
+
 function App() {
   return (
-    <div className="flex flex-col items-center justify-center h-screen">
-      <h1>Re-di is working</h1>
-      <button>Get Started</button>
-    </div>
+    <BrowserRouter>
+      <PrimeReactProvider>
+        <Routes />
+      </PrimeReactProvider>
+    </BrowserRouter>
   );
 }
 
