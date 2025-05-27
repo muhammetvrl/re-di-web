@@ -5,7 +5,7 @@ import App from './App.tsx';
 import { Provider } from 'react-redux';
 import { store } from './app/store.ts';
 
-import 'primereact/resources/themes/lara-light-indigo/theme.css';
+import 'primereact/resources/themes/saga-blue/theme.css';
 import 'primereact/resources/primereact.min.css';
 import 'primeicons/primeicons.css';
 

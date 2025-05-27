@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+.p-calendar:not(.p-calendar-disabled).p-focus > .p-inputtext {
+  border-style: none;
+  box-shadow: none;
+}
+
+.p-calendar .p-inputtext::placeholder {
+  color: #6b7280;
+}
+
 .multiline-underline-link {
   text-decoration-line: underline;
   text-decoration-thickness: 3px;
