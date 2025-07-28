@@ -1,8 +1,10 @@
 import { configureStore } from '@reduxjs/toolkit';
+import templateReducer from '../features/templateSlice';
 
 export const store = configureStore({
   reducer: {
     // auth: authReducer,
+    template: templateReducer,
   },
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware({

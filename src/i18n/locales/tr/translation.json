@@ -1,0 +1,798 @@
+{
+  "layout": {
+    "header": {
+      "home": "Anasayfa",
+      "aboutUs": "Hakkımızda",
+      "solutions": "Çözümler",
+      "disasterPack": "Afet Paketi",
+      "esgPack": "ESG Paketi",
+      "resources": "Kaynaklar",
+      "blog": "Blog",
+      "bookDemo": "Demo Talebi",
+      "login": "Giriş Yap"
+    },
+    "footer": {
+      "description": "Kuruluşları daha dirençli ve sürdürülebilir bir gelecek için veri odaklı risk yönetimi çözümleriyle güçlendiriyoruz.",
+      "solutions": "Çözümler",
+      "disasterRiskPack": "Afet Risk Paketi",
+      "esgRiskPack": "ESG Risk & Performans Paketi",
+      "climatePack": "İklim Paketi",
+      "comingSoon": "Çok Yakında",
+      "company": "Şirket",
+      "aboutUs": "Hakkımızda",
+      "resources": "Kaynaklar",
+      "contact": "İletişim",
+      "newsletter": "Bülten",
+      "newsletterDescription": "Afet ve ESG risklerinden bir adım önde olun. İçgörüler ve raporlara erken erişim için abone olun.",
+      "rightsReserved": "Tüm hakları saklıdır.",
+      "privacyPolicy": "Gizlilik Politikası",
+      "termsOfService": "Hizmet Şartları"
+    }
+  },
+  "home": {
+    "heroSection": {
+      "reveal": "Ortaya Çıkar.",
+      "resolve": "Çöz.",
+      "ready": "Hazır.",
+      "subtitle": "Kuruluşları veri odaklı risk yönetimiyle güçlendiriyoruz",
+      "bookDemo": "Demo Talebi",
+      "learnMore": "Daha Fazla Bilgi"
+    },
+    "introSection": {
+      "title": "Akıllı afet riski ve ESG yönetimi çözümleri sunarak kuruluşların hazır, dirençli ve uyumlu kalmasına yardımcı oluyoruz",
+      "description": "REDI, etkileşimli panolar, coğrafi analizler ve otomatik senaryo planlaması ile bulut tabanlı bir afet ve ESG risk yönetimi platformudur. Kriz öncesi, sırasında ve sonrasında karar vericileri desteklemek için tasarlanmıştır."
+    },
+    "solutionPacksSection": {
+      "title": "Çözüm Paketlerimiz",
+      "subtitle": "Riskleri yönetmek ve dayanıklılığı artırmak için kapsamlı araçlar",
+      "disasterPack": {
+        "title": "Afet Paketi",
+        "description": "Yapay zeka destekli analizler ve gerçek zamanlı izleme ile olaylar öncesi ve sonrası kapsamlı afet riski yönetimi ve koordinasyonu.",
+        "features": {
+          "riskAssessment": "Risk Değerlendirmesi",
+          "earlyWarning": "Erken Uyarı Sistemi",
+          "responsePlanning": "Yanıt Planlaması",
+          "businessContinuity": "İş Sürekliliği"
+        },
+        "cta": "Afet Paketini Keşfet"
+      },
+      "esgPack": {
+        "title": "ESG Paketi",
+        "description": "ESG risklerini belirleyin, sürdürülebilirliği operasyonlara entegre edin ve otomatik uyum izleme ve performans takibi ile ilerlemeyi ölçün.",
+        "features": {
+          "supplierAssessment": "Tedarikçi Değerlendirmesi",
+          "esgScoring": "ESG Skorlama",
+          "complianceMonitoring": "Uyum İzleme"
+        },
+        "cta": "ESG Paketini Keşfet"
+      },
+      "climatePack": {
+        "title": "İklim Paketi",
+        "description": "İklim değişikliği etkilerine hazırlık için gelişmiş iklim riski modellemesi ve uyum stratejisi planlaması.",
+        "features": {
+          "climateRiskModeling": "İklim Riski Modellemesi",
+          "carbonTracking": "Karbon Takibi",
+          "adaptationStrategies": "Uyum Stratejileri",
+          "scenarioPlanning": "Senaryo Planlaması",
+          "performanceTracking": "Performans Takibi"
+        },
+        "comingSoon": "Çok Yakında",
+        "cta": "İklim Paketini Keşfet"
+      }
+    },
+    "featuresSection": {
+      "title": "Temel Özellikler",
+      "subtitle": "Platformumuz, riskleri yönetmek ve dayanıklılığı artırmak için kapsamlı bir araç seti sunar",
+      "disasterRiskIntelligencePanel": {
+        "title": "Afet Riski Zekâ Paneli",
+        "description": "Yapay zeka destekli analiz ve tahminlerle potansiyel risklere kapsamlı görünürlük kazanın."
+      },
+      "realTimeWarningSystem": {
+        "title": "Gerçek Zamanlı Uyarı Sistemi",
+        "description": "Varlıklarınızı ve operasyonlarınızı tehdit eden gelişen riskler hakkında anında uyarılar alın."
+      },
+      "customActionPlans": {
+        "title": "Özel Eylem Planları",
+        "description": "Kuruluşunuzun özel ihtiyaçlarına göre otomatik olarak oluşturulan yanıt planları."
+      },
+      "criticalAssetPlanning": {
+        "title": "Kritik Varlık Planlaması",
+        "description": "Afet öncesinde en önemli fiziksel ve dijital varlıklarınızı belirleyin ve koruyun."
+      },
+      "supplierAssessment": {
+        "title": "Tedarikçi Değerlendirmesi",
+        "description": "Tedarik zinciri risklerini azaltmak için tedarikçilerinizi temel ESG göstergelerine göre değerlendirin."
+      },
+      "automatedEsgScoring": {
+        "title": "Otomatik ESG Skorlama",
+        "description": "ESG performansınızı sektör standartlarına göre takip edin ve karşılaştırın."
+      },
+      "regulatoryCompliance": {
+        "title": "Mevzuata Uyum",
+        "description": "Otomatik izleme ve uyarılarla değişen düzenlemelere uyumlu kalın."
+      },
+      "comingSoon": "Çok Yakında"
+    },
+    "buildingTypesSection": {
+      "title": "Yapay zekayı kullanıyoruz",
+      "subtitle": "afetlere hazır, dirençli organizasyonlar inşa etmek için",
+      "officeBuildings": "Ofis Binaları",
+      "publicBuildings": "Kamu Binaları",
+      "industrialFacilities": "Endüstriyel Tesisler",
+      "factories": "Fabrikalar"
+    }
+  },
+  "ui": {
+    "newsletterForm": {
+      "thankYou": "Abone olduğunuz için teşekkürler!",
+      "emailPlaceholder": "E-posta adresiniz",
+      "subscribe": "Abone Ol"
+    }
+  },
+  "about": {
+    "metaTitle": "Hakkımızda | RE-DI",
+    "heroTitle": "Hazırlığı rekabet avantajına dönüştürün",
+    "heroSubtitle": "Afetler ve ESG için etkileşimli panolar, bina bazlı analizler ve otomatik risk azaltma planları ile akıllı bir risk yönetimi platformu.",
+    "disasterBadge": "Afet Risk Yönetimi",
+    "disasterTitle": "Afet yaşam döngüsünün tamamında kapsamlı yönetim desteği",
+    "disasterDescription": "Afet risk yönetimi çözümümüz, olaylar öncesi ve sonrası dahil olmak üzere afet yaşam döngüsünün tamamında kapsamlı bir kapsama sağlar.",
+    "disasterPillars": [
+      {
+        "title": "Öncesi: Risk Azaltma ve Hazırlık",
+        "description": "Yapay zeka destekli risk değerlendirmesi, erken uyarı sistemleri ve stratejik planlama ile afet etkisini en aza indirin."
+      },
+      {
+        "title": "Sırasında: Gerçek Zamanlı Müdahale",
+        "description": "Koordine acil durum müdahalesi için dinamik panolar, görev yönetimi ve iletişim araçları."
+      },
+      {
+        "title": "Sonrası: Koordinasyon, İletişim & Süreklilik",
+        "description": "Operasyonları hızlı ve verimli bir şekilde eski haline getirmek için otomatik iş sürekliliği planları ve iyileşme takibi."
+      }
+    ],
+    "keyCapabilities": "Temel Yetkinlikler",
+    "disasterCapabilities": [
+      "Yapay Zeka Destekli Risk Analizi",
+      "Gerçek Zamanlı Uyarı Sistemi",
+      "Dinamik Acil Durum Panoları",
+      "Otomatik Müdahale Protokolleri",
+      "İş Sürekliliği Planlaması",
+      "İyileşme Süreci Takibi"
+    ],
+    "esgIntegrationFeatures": "ESG Entegrasyon Özellikleri",
+    "esgFeatures": [
+      "Tedarikçi ESG Değerlendirmesi",
+      "Otomatik Uyum İzleme",
+      "Tedarik Zinciri Risk Haritalama",
+      "Mevzuat Eğilim Analizi",
+      "ESG Performans Panoları",
+      "TSRS 1-2 Raporlama Entegrasyonu"
+    ],
+    "esgBadge": "ESG Risk Yönetimi",
+    "esgTitle": "ESG + Tedarik Zinciri Risk çözümleri",
+    "esgDescription": "ESG çözümümüz, kuruluşların çevresel ve sosyal riskleri belirlemesine, sürdürülebilirliği operasyonlara entegre etmesine ve tedarik zinciri dayanıklılığını sağlarken ESG hedeflerine yönelik ilerlemeyi ölçmesine yardımcı olur.",
+    "esgPillars": [
+      {
+        "title": "Tedarik Zincirinde ESG Risklerini Belirle",
+        "description": "Tüm değer zincirinizde kapsamlı tedarikçi değerlendirmeleri ve risk haritalama."
+      },
+      {
+        "title": "ESG'yi Stratejik Operasyonlara Entegre Et",
+        "description": "Sürdürülebilirlik unsurlarını günlük iş kararlarına ve planlamaya entegre edin."
+      },
+      {
+        "title": "İzle ve İyileştir",
+        "description": "İlerlemenizi takip edin, uyum raporları oluşturun ve ESG performansını sürekli geliştirin."
+      }
+    ],
+    "foundersTitle": "Kurucularımızla Tanışın",
+    "foundersSubtitle": "Daha dirençli bir gelecek inşa etmeye kendini adamış vizyoner liderler",
+    "founders": [
+      { "title": "Kurucu Ortak & Başkan" },
+      { "title": "Yönetici Ortak, Afet Riski & Dayanıklılık Yöneticisi" },
+      { "title": "Kurucu Ortak, İş Geliştirme & Ortaklıklar" },
+      { "title": "Kurucu Ortak, Büyüme & Müşteri Başarısı" },
+      { "title": "Proje Analisti" }
+    ],
+    "founderLinkedinLabel": "{{name}} LinkedIn profilini ziyaret et"
+  },
+  "disasterPack": {
+    "metaTitle": "Afet Paketi | RE-DI",
+    "heroBadge": "Afet Risk Yönetimi",
+    "heroTitle": "Afet Risk Zekası Merkezi",
+    "heroSubtitle": "Yapay zeka destekli analizler, gerçek zamanlı izleme ve planlama ile afet risklerini yönetmek için kapsamlı bir platform.",
+    "bookDemo": "Demo Talebi",
+    "learnMore": "Daha Fazla Bilgi",
+    "pillarsTitle": "Afet Risk Yönetiminin Üç Temeli",
+    "pillarsSubtitle": "Kurumsal dayanıklılık oluşturmak için kapsamlı yaklaşımımız",
+    "pillars": [
+      {
+        "title": "Afet Risklerini Görünür Kılın",
+        "description": "Uzmanlığımızı ve yapay zeka destekli analizlerimizi kullanarak potansiyel riskleri oluşmadan önce belirliyor, değerlendiriyor ve görselleştiriyoruz—erken harekete geçmeniz ve etkiyi azaltmanız için öngörü sağlıyoruz."
+      },
+      {
+        "title": "Hazırlığı Güçlendirin",
+        "description": "Kuruluşunuza özel eylem planları, eğitim modülleri ve acil durum protokolleriyle güçlü risk azaltma yetenekleri oluşturun."
+      },
+      {
+        "title": "İnsanları Koruyun, Operasyonları Sürdürün",
+        "description": "Ekiplerinizin güvenliğini sağlarken kritik operasyonları sürdürün. RE-DI, rol tabanlı süreklilik planları, gerçek zamanlı takip ve kriz sonrası şefkatli iyileşme ile toparlanmayı koordine etmenize yardımcı olur."
+      }
+    ],
+    "beforeDisasterTitle": "Afet Öncesi",
+    "riskReductionTitle": "Risk Azaltma",
+    "beforeDisasterDescription": "Platformumuz, gelişmiş analizler, planlama araçları ve yapılandırılmış iş akışlarını bir araya getirerek kuruluşların kriz öncesinde proaktif olarak hazırlık yapmasını, kırılganlığı azaltmasını ve dayanıklılık oluşturmasını sağlar.",
+    "aiRiskAnalysisTitle": "Yapay Zeka Destekli Risk Analizi",
+    "aiRiskAnalysisDescription": "Makine öğrenimini kullanarak konumlar, varlıklar ve tedarik zincirleri genelinde riskleri tehdit haline gelmeden önce belirleyin, değerlendirin ve önceliklendirin.",
+    "riskReductionPlanningTitle": "Risk Azaltma Planlaması",
+    "riskReductionPlanningDescription": "Kuruluşunuzun risk profiline göre senaryo tabanlı eylem planları geliştirin; tehlike maruziyeti, kaynak kapasitesi ve mevzuat gerekliliklerini entegre edin.",
+    "taskIncidentMonitoringTitle": "Görev & Olay İzleme",
+    "taskIncidentMonitoringDescription": "Sorumlulukları atayın, hazırlık görevlerini izleyin ve herkesin kritik anda rolünü bilmesini sağlamak için merkezi bir görev panosunda tatbikatlar simüle edin.",
+    "afterDisasterTitle": "Afet Sonrası",
+    "communicationCoordinationTitle": "İletişim & Koordinasyon",
+    "afterDisasterDescription": "Bir afet meydana geldiğinde, RE-DI kuruluşların insanları korumak, kontrolü sürdürmek ve toparlanmayı koordine etmek için hızlı hareket etmesine yardımcı olur—hepsi tek bir yerde.",
+    "checkInSystemTitle": "Yoklama Sistemi: “Güvende misiniz?” / “Yardıma ihtiyacınız var mı?”",
+    "checkInSystemDescription": "Personel ve paydaşların kriz anının ilk dakikalarında güvenliği önceliklendirerek durumlarını mobil üzerinden anında bildirmelerini sağlayın.",
+    "locationTrackingTitle": "Konum Tabanlı Takip",
+    "locationTrackingDescription": "Acil müdahale ve kaynak tahsisini yönlendirmek için ekip üyelerinin ve saha varlıklarının gerçek zamanlı güvenlik durumunu harita üzerinde görselleştirin.",
+    "incidentCoordinationTitle": "Olay Koordinasyon Paneli",
+    "incidentCoordinationDescription": "İyileşme süreci boyunca iletişim, dokümantasyon ve karar desteği sağlayan entegre bir kontrol merkeziyle afet sonrası operasyonları kolaylaştırın.",
+    "featuresTitle": "Kapsamlı Özellik Seti",
+    "featuresSubtitle": "Afet risklerini etkin şekilde yönetmek için ihtiyacınız olan her şey",
+    "features": [
+      {
+        "title": "Afet Riski Zekâ Panosu",
+        "description": "Operasyonlarınızdaki zafiyetleri belirleyen yapay zeka destekli değerlendirme araçlarıyla potansiyel riskleri analiz edin ve izleyin."
+      },
+      {
+        "title": "Gerçek Zamanlı Uyarı Sistemi",
+        "description": "Varlıklarınıza ve coğrafi konumlarınıza özgü gelişen tehditler hakkında anında uyarılar alın."
+      },
+      {
+        "title": "Özel Eylem Planları",
+        "description": "Kuruluşunuzun yapısına, varlıklarına ve risk profiline göre özel yanıt protokolleri edinin."
+      },
+      {
+        "title": "Kritik Varlık & Tedarikçi Planlaması",
+        "description": "En önemli fiziksel varlıklarınızı ve tedarik zinciri ilişkilerinizi belirleyin ve koruyun."
+      },
+      {
+        "title": "Simülasyon Tabanlı Eğitim Modülleri",
+        "description": "Ekibinizi gerçekçi afet senaryoları ve etkileşimli eğitimlerle hazırlayın."
+      },
+      {
+        "title": "Otomatik Oluşturulan İş Sürekliliği Planları",
+        "description": "Gelişen durumlara uyum sağlayan kapsamlı iş sürekliliği planları oluşturun."
+      }
+    ],
+    "comingSoon": "Çok Yakında",
+    "productCatalogTitle": "Ürün Kataloğu",
+    "productCatalogSubtitle": "RE-DI çözümleri çeşitli bina tipleri ve tesisler için özelleştirilmiştir",
+    "buildingTypes": [
+      {
+        "title": "Ofis Binaları",
+        "description": "Kurumsal ofis alanları ve genel merkezler için kapsamlı risk yönetimi."
+      },
+      {
+        "title": "Gökdelenler",
+        "description": "Karmaşık tahliye ihtiyaçlarına sahip yüksek katlı binalar için özel çözümler."
+      },
+      {
+        "title": "Fabrikalar",
+        "description": "Operasyonel sürekliliğe odaklanan endüstriyel tesis koruması."
+      },
+      {
+        "title": "Endüstriyel Tesisler",
+        "description": "Altyapı ve endüstriyel işleme tesisleri için risk yönetimi."
+      },
+      {
+        "title": "Alışveriş Merkezleri",
+        "description": "Yüksek yoğunluklu kamu ticari alanları için çözümler."
+      },
+      {
+        "title": "Oteller",
+        "description": "Konaklama tesisleri için misafir güvenliği ve iş sürekliliği."
+      },
+      {
+        "title": "Hastaneler",
+        "description": "Özel sağlık sürekliliği planlamasıyla kritik tesis koruması."
+      },
+      { "title": "Okullar", "description": "Eğitim kurumları için güvenlik odaklı çözümler." }
+    ]
+  },
+  "esgPack": {
+    "metaTitle": "ESG Paketi | RE-DI",
+    "heroBadge": "ESG Yönetimi",
+    "heroTitle": "ESG Yönetim Merkezi",
+    "heroSubtitle": "Redi'nin ESG çözümü, kuruluşların ölçülebilir iş değeri sağlayan, maliyet tasarrufu, verimlilik artışı ve risk azaltımı getiren yüksek etkili sürdürülebilirlik çabalarına odaklanmasını sağlar; tedarik zinciri dayanıklılığını güçlendirir ve ESG hedeflerine yönelik ilerlemeyi takip eder.",
+    "bookDemo": "Demo Talebi",
+    "pillarsTitle": "ESG Yönetiminin Üç Temeli",
+    "pillarsSubtitle": "Sürdürülebilir ve dayanıklı organizasyonlar inşa etmek için kapsamlı yaklaşımımız",
+    "pillars": [
+      {
+        "title": "İş Akışında ESG Risklerini Belirle",
+        "description": "Kapsamlı analiz ve risk haritalama ile tüm iş akışınız ve değer zincirinizdeki potansiyel ESG zafiyetlerini ortaya çıkarın."
+      },
+      {
+        "title": "ESG'yi Stratejik Operasyonlara ve Tedarik Zinciri Yönetimine Entegre Et",
+        "description": "Sürdürülebilirlik unsurlarını günlük kararlara ve tedarik zinciri yönetimine entegre ederek dayanıklı ve sürdürülebilir bir iş modeli oluşturun."
+      },
+      {
+        "title": "Ölç, Raporla ve İyileştir",
+        "description": "İlerlemenizi takip edin, uyum raporları oluşturun ve veri odaklı içgörülerle ESG performansını sürekli geliştirin."
+      }
+    ],
+    "dashboardAlt": "ESG yönetim panosu",
+    "platformCapabilitiesTitle": "Platform Yetenekleri",
+    "platformCapabilitiesDescription": "ESG platformumuz, sürdürülebilirlik yönetimi ve raporlaması alanında karmaşık yapıyı yönetmenize yardımcı olmak için gelişmiş analizleri mevzuat uzmanlığıyla birleştirir.",
+    "aiEsgIntelligenceTitle": "Yapay Zeka Destekli ESG Zekası",
+    "aiEsgIntelligenceDescription": "ESG performansını analiz etmek ve iyileştirme fırsatlarını belirlemek için yapay zekadan yararlanın.",
+    "performanceDashboardsTitle": "ESG Performans Panoları",
+    "performanceDashboardsDescription": "Temel ESG metriklerini izleyin ve performansınızı hedefler ve sektör standartlarıyla karşılaştırın.",
+    "complianceMonitoringTitle": "Uyum İzleme & Uyarılar",
+    "complianceMonitoringDescription": "Otomatik izleme ve zamanında uyarılarla mevzuat gerekliliklerinin önünde olun.",
+    "featuresTitle": "ESG Özellik Seti",
+    "featuresSubtitle": "ESG performansını etkin şekilde yönetmek için ihtiyacınız olan her şey",
+    "features": [
+      {
+        "title": "ESG Performans Ölçümü",
+        "description": "Tedarikçilerinizin ESG performansını değerlendirin ve tedarik zincirinizdeki potansiyel riskleri belirleyip azaltın."
+      },
+      {
+        "title": "Otomatik ESG Skorlama & Kıyaslama",
+        "description": "Performansınızı sektörünüzdeki diğer firmalar ve standartlarla otomatik olarak karşılaştırın."
+      },
+      {
+        "title": "Mevzuata Uyum İzleme",
+        "description": "Değişen düzenlemeleri takip edin ve tüm bölgelerde uyumu sağlayın."
+      },
+      {
+        "title": "Politika Trendlerine Dayalı Aksiyon Önerileri",
+        "description": "Ortaya çıkan politika trendlerine göre ESG performansınızı iyileştirmek için yapay zeka tarafından oluşturulan öneriler alın."
+      },
+      {
+        "title": "Yapay Zeka Destekli İçgörüler & Erken Uyarılar",
+        "description": "Yapay zeka destekli içgörüler ve erken uyarı sinyalleriyle potansiyel ESG sorunlarının önüne geçin."
+      },
+      {
+        "title": "TSRS 1-2 Raporlama Entegrasyonu",
+        "description": "TSRS standartlarına uygun yerleşik şablonlar ve çerçevelerle raporlama sürecinizi kolaylaştırın."
+      }
+    ]
+  },
+  "resources": {
+    "metaTitle": "Kaynaklar | RE-DI",
+    "heroTitle": "Kaynaklar & İçgörüler",
+    "heroSubtitle": "Bilgi tabanımızı, başarı hikayelerimizi ve sektör içgörülerimizi keşfedin; afet risk yönetimi ve ESG'deki en son gelişmelerden haberdar olun.",
+    "learnMore": "Daha Fazla Bilgi",
+    "productCatalogTitle": "Ürün Kataloğu",
+    "productCatalogSubtitle": "RE-DI çözümleri çeşitli bina tipleri ve tesisler için özelleştirilmiştir",
+    "buildingTypes": [
+      {
+        "title": "Ofis Binaları",
+        "description": "Kurumsal ofis alanları ve genel merkezler için kapsamlı risk yönetimi."
+      },
+      {
+        "title": "Gökdelenler",
+        "description": "Karmaşık tahliye ihtiyaçlarına sahip yüksek katlı binalar için özel çözümler."
+      },
+      {
+        "title": "Fabrikalar",
+        "description": "Operasyonel sürekliliğe odaklanan endüstriyel tesis koruması."
+      },
+      {
+        "title": "Endüstriyel Tesisler",
+        "description": "Altyapı ve endüstriyel işleme tesisleri için risk yönetimi."
+      },
+      {
+        "title": "Alışveriş Merkezleri",
+        "description": "Yüksek yoğunluklu kamu ticari alanları için çözümler."
+      },
+      {
+        "title": "Oteller",
+        "description": "Konaklama tesisleri için misafir güvenliği ve iş sürekliliği."
+      },
+      {
+        "title": "Hastaneler",
+        "description": "Özel sağlık sürekliliği planlamasıyla kritik tesis koruması."
+      },
+      { "title": "Okullar", "description": "Eğitim kurumları için güvenlik odaklı çözümler." }
+    ],
+    "caseStudiesTitle": "Vaka Çalışmaları",
+    "caseStudiesSubtitle": "RE-DI çözümlerinin sektörler arası gerçek dünyadaki etkisi",
+    "readCaseStudy": "Vaka Çalışmasını Oku",
+    "risk": "Risk",
+    "filters": {
+      "allBuildings": "Tüm Binalar",
+      "office": "Ofis",
+      "factory": "Fabrika",
+      "hospital": "Hastane",
+      "school": "Okul",
+      "allIndustries": "Tüm Sektörler",
+      "manufacturing": "Üretim",
+      "healthcare": "Sağlık",
+      "education": "Eğitim",
+      "retail": "Perakende",
+      "allLocations": "Tüm Lokasyonlar",
+      "istanbul": "İstanbul",
+      "izmir": "İzmir",
+      "ankara": "Ankara",
+      "allRiskStatus": "Tüm Risk Durumları",
+      "high": "Yüksek",
+      "moderate": "Orta",
+      "low": "Düşük"
+    },
+    "caseStudies": [
+      {
+        "company": "Acme Corp",
+        "field": "Üretim",
+        "location": "İstanbul",
+        "risk": "Yüksek",
+        "title": "Acme Corp için Deprem Hazırlığı",
+        "summary": "Acme Corp, RE-DI'yi kullanarak zafiyetleri belirledi, eylem planları uyguladı ve İstanbul'daki fabrika kampüsünde afet hazırlığını geliştirdi."
+      },
+      {
+        "company": "Medilife Hospital",
+        "field": "Sağlık",
+        "location": "İzmir",
+        "risk": "Orta",
+        "title": "Sağlık Operasyonlarını Korumak",
+        "summary": "Medilife Hospital, bölgesel sel ve deprem olaylarında iş sürekliliğini ve hasta güvenliğini sağlamak için RE-DI'den yararlandı."
+      },
+      {
+        "company": "EduFuture Schools",
+        "field": "Eğitim",
+        "location": "Ankara",
+        "risk": "Düşük",
+        "title": "Eğitimde Dayanıklılık İnşası",
+        "summary": "EduFuture Schools, RE-DI'yi benimseyerek öğrenci ve personel için özel acil durum planları oluşturdu ve düzenli tatbikatlar yaparak hazırlığı artırdı."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Uzmanlarımızdan en güncel içgörüler, araştırmalar ve düşünce liderliği",
+    "readMore": "Devamını oku",
+    "viewAll": "Tüm Makaleleri Gör",
+    "posts": [
+      {
+        "title": "Tedarik Zinciri Yönetiminde ESG'nin Yükselen Önemi",
+        "excerpt": "ESG kriterlerinin tedarik zinciri stratejilerini nasıl yeniden şekillendirdiği ve kuruluşların nasıl uyum sağlayabileceği.",
+        "category": "ESG",
+        "date": "15 Haziran 2023"
+      },
+      {
+        "title": "İklim Değişikliği Çağında Afetlere Hazırlık",
+        "excerpt": "Artan iklimle ilişkili olaylar çağında afet risk yönetiminde yeni yaklaşımlar.",
+        "category": "Afet Riski",
+        "date": "28 Mayıs 2023"
+      },
+      {
+        "title": "2024 Mevzuat Görünümü: ESG Raporlama Gereklilikleri",
+        "excerpt": "ESG raporlama çerçevelerindeki ve uyum gerekliliklerindeki yaklaşan değişikliklere genel bakış.",
+        "category": "Uyum",
+        "date": "10 Nisan 2023"
+      }
+    ]
+  },
+  "login": {
+    "title": "Tekrar Hoş Geldiniz",
+    "subtitle": "Hesabınıza giriş yapın",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "ornek@eposta.com",
+    "passwordLabel": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "loginButton": "Giriş Yap",
+    "loggingIn": "Giriş yapılıyor...",
+    "errors": {
+      "fillFields": "Lütfen her iki alanı da doldurun.",
+      "invalidCredentials": "Geçersiz bilgiler."
+    },
+    "otpTitle": "OTP Kodunu Girin",
+    "otpSubtitle": "E-posta adresinize 6 haneli bir kod gönderdik.",
+    "errorsOtp": {
+      "invalidOtp": "Lütfen geçerli 6 haneli bir kod girin."
+    }
+  },
+  "chatbot": {
+    "heading": "Size bugün nasıl yardımcı olabiliriz?",
+    "inputPlaceholder": "Bana her şeyi sorabilirsiniz...",
+    "sendMessageAria": "Mesajı gönder",
+    "footer": "re-di destekli sohbet botu",
+    "quickLinks": [
+      { "title": "GAP Analizi", "desc": "Şablonları oluşturun ve yönetin" },
+      { "title": "Gap Analizi Testi", "desc": "Anketinize başlayın" },
+      { "title": "Raporlar", "desc": "Risk değerlendirmeleri" }
+    ]
+  },
+  "chatbotPage": {
+    "openSidebarAria": "Kenar çubuğunu aç",
+    "closeSidebarAria": "Kenar çubuğunu kapat",
+    "newChatAria": "Yeni sohbet",
+    "settingsAria": "Ayarlar",
+    "settings": "Ayarlar",
+    "logout": "Çıkış Yap",
+    "viewProfile": "Profili Görüntüle",
+    "recentChatsTitle": "SON SOHBETLER",
+    "recentChats": [
+      "Tedarikçi için ESG Boşlukları",
+      "İzmir Tesiste Sel Riski",
+      "Bekleyen Yangın Tatbikatı Görevi"
+    ],
+    "nav": {
+      "dashboard": { "title": "Panel", "desc": "Genel bakış & analizler" },
+      "alerts": { "title": "Uyarılar" },
+      "templates": { "title": "Şablonlar", "desc": "Boşluk Analizi" },
+      "reports": { "title": "Raporlar", "desc": "Risk değerlendirmeleri" },
+      "gapTest": { "title": "Boşluk Analizi Testi", "desc": "Anketinize başlayın" },
+      "riskMap": { "title": "Risk Haritası", "desc": "Risk görselleştirme" }
+    }
+  },
+  "dashboardLayout": {
+    "pageTitles": {
+      "builder": "GAP Şablon Oluşturucu",
+      "reports": "Raporlar",
+      "assessment": "Değerlendirme",
+      "dashboard": "Panel"
+    },
+    "profile": "Profilim",
+    "settings": "Ayarlar",
+    "logout": "Çıkış Yap",
+    "helpAria": "Yardım",
+    "userMenuAria": "Kullanıcı Menüsü"
+  },
+  "templateSidebar": {
+    "scenario": "Senaryo",
+    "scenarioOptions": {
+      "earthquake": "Deprem",
+      "flood": "Sel",
+      "fire": "Yangın"
+    },
+    "templateDetails": "Şablon Detayları",
+    "titleLabel": "Başlık",
+    "defaultTitle": "Deprem Risk Değerlendirmesi",
+    "descriptionLabel": "Açıklama",
+    "descriptionPlaceholder": "Bu şablon için bir açıklama ekleyin...",
+    "categoryGroupLabel": "Kategori Grubu",
+    "categoryOptions": {
+      "preEarthquake": "Deprem Öncesi",
+      "postEarthquake": "Deprem Sonrası"
+    },
+    "tags": "Etiketler",
+    "addTagButton": "+ Etiket Ekle",
+    "addTagModalTitle": "Etiket Ekle",
+    "tagTitleLabel": "Etiket Başlığı",
+    "tagTitlePlaceholder": "Etiket adını girin",
+    "cancelButton": "İptal",
+    "removeTagAria": "{{tag}} etiketini kaldır",
+    "closeModalAria": "Modali kapat",
+    "defaultTags": ["Deprem", "Risk Değerlendirmesi"]
+  },
+  "templateBuilder": {
+    "header": "Deprem Öncesi Risk Değerlendirmesi",
+    "saveDraft": "Taslağı Kaydet",
+    "preview": "Önizleme",
+    "publishTemplate": "Şablonu Yayınla",
+    "publishSuccessTitle": "Şablon Yayınlandı!",
+    "publishSuccessDesc": "Değerlendirme şablonunuz başarıyla yayınlandı. Hemen chatbot veya değerlendirmelerde kullanmaya başlayabilirsiniz.",
+    "goToChatbot": "Şimdi Chatbot'a Git",
+    "redirectNote": "Otomatik olarak yönlendirileceksiniz.",
+    "editQuestion": "Soruyu Düzenle",
+    "addQuestion": "Soru Ekle",
+    "questionTextLabel": "Soru Metni *",
+    "questionTypeLabel": "Soru Tipi",
+    "shortText": "Kısa Metin",
+    "ratingScale": "Puanlama Ölçeği",
+    "yesNo": "Evet/Hayır",
+    "checkboxList": "Onay Kutusu Listesi",
+    "requiredQuestion": "Zorunlu soru",
+    "questionPreview": "Soru Önizlemesi",
+    "cancel": "İptal",
+    "saveQuestion": "Soruyu Kaydet",
+    "addCategoryTitle": "Yeni Kategori Ekle",
+    "themeTitleLabel": "Tema Başlığı",
+    "categoryHelp": "Kategoriler, değerlendirme sorularınızı mantıksal gruplara ayırmanıza yardımcı olur.",
+    "addCategory": "Kategori Ekle"
+  },
+  "assessmentSidebar": {
+    "overallProgress": "Genel İlerleme",
+    "preEarthquake": "Deprem Öncesi",
+    "postEarthquake": "Deprem Sonrası",
+    "structuralPreparations": "Yapısal Hazırlıklar",
+    "nonStructuralPreparations": "Yapısal Olmayan Hazırlıklar",
+    "earlyWarningSystem": "Erken Uyarı Sistemi ve Planlar",
+    "drillsAndTraining": "Tatbikatlar ve Eğitimler",
+    "interventionInfrastructure": "Müdahale Altyapısı",
+    "shelterAndAssembly": "Barınma ve Toplanma Alanları",
+    "disasterLogistics": "Afet Lojistiği"
+  },
+  "assessment": {
+    "demoTitle": "Deprem Öncesi Risk Değerlendirmesi",
+    "structuralPreparations": "Yapısal Hazırlıklar",
+    "nonStructuralPreparations": "Yapısal Olmayan Hazırlıklar",
+    "earlyWarningSystem": "Erken Uyarı Sistemi ve Planlar",
+    "drillsAndTraining": "Tatbikatlar ve Eğitimler",
+    "q1": "İşletmenin bulunduğu alanda jeoteknik (zemin) etüt yapılmış mı ve sonuçları mevcut mu?",
+    "q2": "Zemin tipi nedir? (Bir raporun mevcut olup olmadığını kontrol edin)",
+    "q3": "Jeoteknik etüt kapsamında sıvılaşma analizi yapılmış mı?",
+    "q4": "Herhangi bir yerel jeolojik risk tespit edilmiş mi?",
+    "q5": "Daha önce sismik risk analizi yapılmış mı?",
+    "q6": "Binalar için sismik performans test raporları (deprem dayanıklılık raporları) mevcut mu?",
+    "q7": "Binaların kolon veya kirişlerinde gözle görülür çatlak, ezilme, beton dökülmesi veya deformasyon var mı?",
+    "q8": "Bina bodrum katlarında nem, rutubet veya su sızıntısı gibi sorunlar gözlemleniyor mu?",
+    "q9": "Binalarda sismik izolatörler var mı?",
+    "q10": "Binalarda deprem hareketlerini algılayıp kaydedebilen bir sismik sensör sistemi var mı?",
+    "q11": "Deprem sırasında devrilme veya çarpışma riski taşıyan tekerlekli veya paletli hareketli ekipmanları sabitlemek için kilit veya bariyer sistemi var mı?",
+    "q12": "Büyük ve ağır malzemeler, deprem sırasında devrilme ve düşme riskini azaltmak için raf sistemlerinin alt seviyelerine yerleştirildi mi?",
+    "q13": "Deprem sarsıntısından doğrudan etkilenme riski yüksek olan kritik iş süreçleri, üretim hatları veya makineler için envanter oluşturulup değerlendirildi mi?",
+    "q14": "Deprem sırasında zarar görme riski taşıyan kritik makineleri ve iş süreçlerini durdurmak veya yavaşlatmak için önceden tanımlanmış prosedürler var mı?",
+    "q15": "Olası bir depremi ana sarsıntıdan önce tespit edip sistemleri uyaran bir erken uyarı sistemi (EUS) kurulmuş ve aktif olarak çalışıyor mu?",
+    "q16": "İşletmede deprem sırasında ve sonrasında yapılacak müdahale adımlarını belirten yazılı ve onaylı bir Deprem Müdahale Planı var mı?",
+    "q17": "Farklı zamanlarda (çalışma saatleri, gece, seyahat, resmi tatiller vb.) meydana gelebilecek depremler için senaryo bazlı eylem planları hazırlanmış mı?",
+    "q18": "İşletmede en son ne zaman deprem tatbikatı yapıldı?",
+    "q19": "En son yapılan deprem tatbikatı veya acil tahliye sırasında gecikme, aksaklık veya güvenlik sorunu yaşandı mı ve bunlar kaydedildi mi?",
+    "q20": "Afet ve acil durumlarda özel politika gerektiren çalışanlar (ör. hamile, engelli, yaşlı veya kronik hastalığı olanlar) için refakatçi kişiler önceden atanıp bilgilendirildi mi?",
+    "q21": "Tüm çalışanlar, depremler ve diğer afet türleriyle ilgili bireysel farkındalık ve güvenli davranış becerilerini geliştirmek için eğitim aldı mı?",
+    "q22": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu gereği, çalışan sayısına göre yeterli sayıda sertifikalı ilkyardımcı var mı?",
+    "noTemplate": "Henüz bir şablon yayınlanmadı.",
+    "submittedTitle": "Değerlendirme Gönderildi!",
+    "submittedDesc": "Değerlendirmeyi tamamladığınız için teşekkürler. Yanıtlarınızı analiz edip en kısa sürede size geri döneceğiz.",
+    "goToChatbot": "Şimdi Chatbot'a Git",
+    "redirectNote": "Otomatik olarak yönlendirileceksiniz.",
+    "star": "yıldız",
+    "yes": "Evet",
+    "no": "Hayır",
+    "selectAllThatApply": "Uygun olanların tümünü seçin",
+    "option": "Seçenek {{number}}",
+    "yourAnswer": "Cevabınız...",
+    "back": "Geri",
+    "questionOf": "Soru {{current}} / {{total}}",
+    "closeInfo": "Bilgilendirmeyi kapat",
+    "infoBox": "Bu değerlendirme, deprem etkisi ve müdahale ihtiyaçları hakkında kritik bilgileri toplamaya yardımcı olur. Lütfen tüm zorunlu soruları en iyi bildiğiniz şekilde doldurun.",
+    "previous": "Önceki",
+    "continue": "Devam",
+    "submitAssessment": "Değerlendirmeyi Gönder",
+    "exitModal": {
+      "title": "Değerlendirmeden Çık?",
+      "message": "Çıkmak istediğinizden emin misiniz? İlerlemeniz kaydedilecek, ancak geri döndüğünüzde baştan başlamanız gerekecek.",
+      "cancel": "İptal",
+      "exit": "Değerlendirmeden Çık"
+    }
+  },
+  "reports": {
+    "header": {
+      "title": "Deprem GAP Analiz Panosu",
+      "location": "Lokasyon: X Tesisi – Ofis & Üretim • Tarih: 10 Haz 2025",
+      "refresh": "Yenile",
+      "export": "Dışa Aktar"
+    },
+    "summary": {
+      "title": "Yönetici Özeti",
+      "body": "Kuruluşun deprem hazırlığında kritik iyileştirme alanları tespit edilmiştir. Yapısal risk analizleri güncel değildir, erken uyarı sistemleri test edilmemiştir ve ekipman sabitlemesi yetersizdir. Ekip farkındalığı orta düzeydedir. Acil durum müdahale planlarının revize edilmesi gerekmektedir."
+    },
+    "map": {
+      "title": "Deprem Risk Haritası"
+    },
+    "metrics": {
+      "overallScore": "Genel Skor",
+      "actionPlanStatus": "Eylem Planı Durumu",
+      "completed": "Tamamlandı",
+      "active": "Aktif",
+      "pending": "Beklemede",
+      "overallPreparedness": "Genel Hazırlık"
+    },
+    "radar": {
+      "title": "Deprem Hazırlık Dağılımı",
+      "earlyWarning": "Erken Uyarı Sistemleri & Planlar",
+      "drillsTraining": "Tatbikatlar & Eğitimler",
+      "disasterLogistics": "Afet Lojistiği",
+      "structuralPreparedness": "Yapısal Hazırlıklar",
+      "nonStructuralPreparedness": "Yapısal Olmayan Hazırlıklar",
+      "preparednessScore": "Hazırlık Skoru"
+    },
+    "purpose": {
+      "title": "Amaç",
+      "body": "Mevcut ve ideal deprem hazırlık durumları arasındaki boşlukları belirlemek, iyileştirme alanlarını vurgulamak ve uygulanabilir planlar için temel sağlamak."
+    },
+    "methodology": {
+      "title": "Metodoloji",
+      "standards": "Referans Standartlar: ISO 45001, ISO 22301, NFPA 1660, AFAD Deprem Yönetimi",
+      "inspection": "Saha incelemesi, doküman analizi, kontrol listeleri"
+    },
+    "actionPlan": {
+      "title": "Eylem Planı",
+      "actionTitle": "Eylem Başlığı",
+      "responsible": "Sorumlu",
+      "targetDate": "Hedef Tarih",
+      "status": "Durum",
+      "updateStructural": "Yapısal Risk Analizlerini Güncelle",
+      "anchoringEquipment": "Kritik Ekipmanların Sabitlenmesi",
+      "testEarlyWarning": "Erken Uyarı Sistemini Test Et",
+      "revisePlans": "Acil Durum Planlarını Revize Et",
+      "updateInventories": "Malzeme Envanterlerini Güncelle",
+      "awarenessWorkshop": "Farkındalık Atölyesi",
+      "facilityEng": "Tesis Müh.",
+      "operations": "Operasyon",
+      "itSecurity": "BT & Güvenlik",
+      "hsse": "İSG",
+      "logistics": "Lojistik",
+      "hr": "İK",
+      "completed": "Tamamlandı",
+      "active": "Aktif",
+      "pending": "Beklemede"
+    },
+    "managerNote": {
+      "title": "Yönetici Yorumu",
+      "body": "Mevcut farkındalık zayıf, ancak mevcut teknik sistemler büyük fırsat sunuyor. Bir iletişim stratejisiyle birleştirilirse, Re-Di ile takip çok etkili olacaktır.",
+      "footer": "— Afet Yöneticisi, 10 Haz 2025"
+    }
+  },
+  "earthquakeMap": {
+    "alt": "Deprem Risk Haritası",
+    "viewCompanyInfo": "Şirket bilgisini görüntüle",
+    "close": "Kapat",
+    "type": "Tip",
+    "age": "Yaş",
+    "years": "yıl",
+    "riskLevel": {
+      "label": "Risk Seviyesi",
+      "high": "Yüksek",
+      "moderate": "Orta",
+      "low": "Düşük",
+      "veryLow": "Çok Düşük"
+    },
+    "ground": "zemin",
+    "kmToFault": "km fay hattına",
+    "flood": "Sel",
+    "fire": "Yangın",
+    "meteorological": "Meteorolojik",
+    "category": {
+      "label": "Kategori",
+      "company": "Şirket Varlığı",
+      "supplier": "Tedarikçi Tesisi",
+      "employee": "Çalışan Konutu"
+    },
+    "recommendation": "Öneri",
+    "openInGoogleMaps": "Google Haritalar'da Aç",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır"
+  },
+  "riskMap": {
+    "filters": {
+      "title": "Filtreler",
+      "all": "Tümü",
+      "company": "Şirket",
+      "supplier": "Tedarikçi",
+      "employee": "Çalışan",
+      "scenario": "Senaryo",
+      "earthquakeScenario": "Deprem Senaryosu",
+      "riskLevels": "Risk Seviyeleri",
+      "high": "Yüksek (75-100)",
+      "moderate": "Orta (50-75)",
+      "low": "Düşük (25-50)",
+      "veryLow": "Çok Düşük (0-25)"
+    },
+    "map": {
+      "failed": "Google Haritalar yüklenemedi",
+      "loading": "Harita yükleniyor..."
+    },
+    "info": {
+      "type": "Tip",
+      "age": "Yaş",
+      "years": "yıl",
+      "riskLevel": "Risk Seviyesi",
+      "high": "Yüksek",
+      "moderate": "Orta",
+      "low": "Düşük",
+      "veryLow": "Çok Düşük",
+      "category": "Kategori",
+      "companyAsset": "Şirket Varlığı",
+      "supplierFacility": "Tedarikçi Tesisi",
+      "employeeResidence": "Çalışan Konutu",
+      "recommendation": "Öneri",
+      "openInGoogleMaps": "Google Haritalar'da Aç",
+      "scenario": "• senaryo"
+    },
+    "pageTitle": "Risk Haritası"
+  }
+}

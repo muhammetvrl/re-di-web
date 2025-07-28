@@ -1,62 +1,80 @@
-import { Button as PrimeButton } from 'primereact/button';
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-export type ButtonProps = {
-  label: string;
-  variant?: 'primary' | 'secondary' | 'outline';
-  size?: 'sm' | 'md' | 'lg';
-  icon?: string;
-  iconPos?: 'left' | 'right';
-  className?: string;
-  loading?: boolean;
-  onClick?: (e: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void;
-  type?: 'button' | 'submit' | 'reset';
-  disabled?: boolean;
-};
+type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'text';
+type ButtonSize = 'sm' | 'md' | 'lg';
 
-const variantClasses: Record<string, string> = {
-  primary:
-    'bg-gradient-to-r from-blue-500 to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 shadow-blue rounded-button',
-  secondary:
-    'bg-white/10 backdrop-blur-sm text-white border border-white/20 hover:bg-white/20 rounded-button',
-  outline:
-    'bg-transparent border border-primary-500 text-primary-700 hover:bg-primary-50 rounded-button',
-};
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  children: React.ReactNode;
+  variant?: ButtonVariant;
+  size?: ButtonSize;
+  to?: string;
+  href?: string;
+  fullWidth?: boolean;
+  target?: '_blank' | '_self';
+}
 
-const sizeClasses: Record<string, string> = {
-  sm: 'px-4 py-2 text-sm',
-  md: 'px-6 py-3 text-base',
-  lg: 'px-8 py-4 text-lg',
-};
-
-export const Button: React.FC<ButtonProps> = ({
-  label,
+const Button: React.FC<ButtonProps> = ({
+  children,
   variant = 'primary',
   size = 'md',
-  icon,
-  iconPos = 'left',
-  className = '',
-  loading = false,
-  onClick,
-  type = 'button',
-  disabled = false,
+  to,
+  href,
+  target,
+  fullWidth = false,
+  ...props
 }) => {
+  const baseClasses =
+    'inline-flex items-center justify-center rounded-md font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:cursor-not-allowed';
+
+  const variantClasses = {
+    primary:
+      'bg-primary-blue text-white hover:bg-primary-blue/90 focus:ring-primary-blue disabled:bg-gray-300',
+    secondary:
+      'bg-accent-blue text-gray-800 hover:bg-accent-blue/90 focus:ring-accent-blue disabled:bg-gray-300',
+    outline:
+      'border border-gray-300 bg-transparent text-gray-700 hover:bg-gray-50 focus:ring-gray-400 disabled:bg-gray-100 disabled:text-gray-400',
+    text: 'bg-transparent text-primary-blue hover:bg-gray-100 focus:ring-primary-blue disabled:text-gray-400',
+  };
+
+  const sizeClasses = {
+    sm: 'text-xs px-3 py-1.5',
+    md: 'text-sm px-4 py-2',
+    lg: 'text-base px-6 py-3',
+  };
+
+  const classes = `
+    ${baseClasses} 
+    ${variantClasses[variant]} 
+    ${sizeClasses[size]}
+    ${fullWidth ? 'w-full' : ''}
+  `;
+
+  if (to) {
+    return (
+      <Link to={to} className={classes}>
+        {children}
+      </Link>
+    );
+  }
+
+  if (href) {
+    return (
+      <a
+        href={href}
+        target={target}
+        rel={target === '_blank' ? 'noopener noreferrer' : undefined}
+        className={classes}
+      >
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <PrimeButton
-      label={label}
-      icon={icon}
-      iconPos={iconPos}
-      className={[
-        variantClasses[variant],
-        sizeClasses[size],
-        'font-semibold transition-all duration-300 cursor-pointer whitespace-nowrap',
-        className,
-      ].join(' ')}
-      loading={loading}
-      onClick={onClick}
-      type={type}
-      disabled={disabled}
-    />
+    <button className={classes} {...props}>
+      {children}
+    </button>
   );
 };
 

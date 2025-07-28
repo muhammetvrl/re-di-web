@@ -1,0 +1,36 @@
+.language-switcher-container {
+  display: flex;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: #4f88ff;
+  padding: 4px 4px;
+}
+
+.language-button {
+  padding: 4px 12px;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  font-size: 14px;
+  color: #0f142e;
+}
+
+.language-button.active {
+  background-color: #0f142e;
+  color: white;
+}
+
+/* Black variant styles */
+.language-switcher-container.black-variant .language-button.active {
+  background-color: #000;
+  color: white;
+}
+
+.language-switcher-container.black-variant {
+  background-color: #f9fafb;
+}
+.language-switcher-container.black-variant .language-button {
+  color: #000;
+}

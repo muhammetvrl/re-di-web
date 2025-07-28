@@ -1,0 +1,804 @@
+{
+  "layout": {
+    "header": {
+      "home": "Home",
+      "aboutUs": "About Us",
+      "solutions": "Solutions",
+      "disasterPack": "Disaster Pack",
+      "esgPack": "ESG Pack",
+      "resources": "Resources",
+      "blog": "Blog",
+      "bookDemo": "Book a Demo",
+      "login": "Login"
+    },
+    "footer": {
+      "description": "Empowering organizations with data-driven risk management solutions for a more resilient and sustainable future.",
+      "solutions": "Solutions",
+      "disasterRiskPack": "Disaster Risk Pack",
+      "esgRiskPack": "ESG Risk & Performance Pack",
+      "climatePack": "Climate Pack",
+      "comingSoon": "Coming Soon",
+      "company": "Company",
+      "aboutUs": "About Us",
+      "resources": "Resources",
+      "contact": "Contact",
+      "newsletter": "Newsletter",
+      "newsletterDescription": "Stay ahead of disaster and ESG risks. Subscribe for insights and early access to reports.",
+      "rightsReserved": "All rights reserved.",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service"
+    }
+  },
+  "home": {
+    "heroSection": {
+      "reveal": "Reveal.",
+      "resolve": "Resolve.",
+      "ready": "Ready.",
+      "subtitle": "Empowering organizations with data-driven risk management",
+      "bookDemo": "Book a Demo",
+      "learnMore": "Learn More"
+    },
+    "introSection": {
+      "title": "We deliver intelligent disaster risk and ESG management solutions to help organizations stay ready, resilient, and compliant",
+      "description": "REDI is a cloud-based disaster and ESG risk management platform with interactive dashboards, geospatial analytics, and automated scenario planning. Designed to support decision-makers before, during, and after crisis."
+    },
+    "solutionPacksSection": {
+      "title": "Our Solution Packs",
+      "subtitle": "Comprehensive tools to manage risks and enhance resilience",
+      "disasterPack": {
+        "title": "Disaster Pack",
+        "description": "Comprehensive disaster risk management and coordination before and after incidents with AI-powered analytics and real-time monitoring.",
+        "features": {
+          "riskAssessment": "Risk Assessment",
+          "earlyWarning": "Early Warning System",
+          "responsePlanning": "Response Planning",
+          "businessContinuity": "Business Continuity"
+        },
+        "cta": "Explore Disaster Pack"
+      },
+      "esgPack": {
+        "title": "ESG Pack",
+        "description": "Identify ESG risks, integrate sustainability into operations, and measure progress with automated compliance monitoring and performance tracking.",
+        "features": {
+          "supplierAssessment": "Supplier Assessment",
+          "esgScoring": "ESG Scoring",
+          "complianceMonitoring": "Compliance Monitoring"
+        },
+        "cta": "Explore ESG Pack"
+      },
+      "climatePack": {
+        "title": "Climate Pack",
+        "description": "Advanced climate risk modeling and adaptation strategy planning to prepare for climate change impacts.",
+        "features": {
+          "climateRiskModeling": "Climate Risk Modeling",
+          "carbonTracking": "Carbon Tracking",
+          "adaptationStrategies": "Adaptation Strategies",
+          "scenarioPlanning": "Scenario Planning",
+          "performanceTracking": "Performance Tracking"
+        },
+        "comingSoon": "Coming Soon",
+        "cta": "Explore Climate Pack"
+      }
+    },
+    "featuresSection": {
+      "title": "Key Features",
+      "subtitle": "Our platform offers a comprehensive set of tools to manage risks and improve resilience",
+      "disasterRiskIntelligencePanel": {
+        "title": "Disaster Risk Intelligence Panel",
+        "description": "Gain comprehensive visibility into potential risks with AI-driven analysis and predictions."
+      },
+      "realTimeWarningSystem": {
+        "title": "Real-Time Warning System",
+        "description": "Receive instant alerts about emerging threats to your assets and operations."
+      },
+      "customActionPlans": {
+        "title": "Custom Action Plans",
+        "description": "Automatically generated response plans tailored to your organization's specific needs."
+      },
+      "criticalAssetPlanning": {
+        "title": "Critical Asset Planning",
+        "description": "Identify and protect your most important physical and digital assets before disaster strikes."
+      },
+      "supplierAssessment": {
+        "title": "Supplier Assessment",
+        "description": "Evaluate your suppliers based on key ESG indicators to reduce supply chain risks."
+      },
+      "automatedEsgScoring": {
+        "title": "Automated ESG Scoring",
+        "description": "Track and benchmark your ESG performance against industry standards."
+      },
+      "regulatoryCompliance": {
+        "title": "Regulatory Compliance",
+        "description": "Stay compliant with evolving regulations through automated monitoring and alerts."
+      },
+      "comingSoon": "Coming Soon"
+    },
+    "buildingTypesSection": {
+      "title": "We use AI ",
+      "subtitle": "to build resilient organizations, ready for disasters",
+      "officeBuildings": "Office Buildings",
+      "publicBuildings": "Public Buildings",
+      "industrialFacilities": "Industrial Facilities",
+      "factories": "Factories"
+    }
+  },
+  "ui": {
+    "newsletterForm": {
+      "thankYou": "Thank you for subscribing!",
+      "emailPlaceholder": "Your email address",
+      "subscribe": "Subscribe"
+    }
+  },
+  "about": {
+    "metaTitle": "About Us | RE-DI",
+    "heroTitle": "Turn preparedness into a competitive advantage",
+    "heroSubtitle": "An intelligent risk management platform for disasters and ESG with interactive dashboards, building-based analysis, and automated risk reduction plans.",
+    "disasterBadge": "Disaster Risk Management",
+    "disasterTitle": "Comprehensive management assistance across the entire disaster lifecycle",
+    "disasterDescription": "Our disaster risk management solution provides a comprehensive coverage across the entire disaster lifecycle - before and after events occur.",
+    "disasterPillars": [
+      {
+        "title": "Before: Risk Reduction and Preparedness",
+        "description": "AI-powered risk assessment, early warning systems, and strategic planning to minimize disaster impact."
+      },
+      {
+        "title": "During: Real-time Response",
+        "description": "Dynamic dashboards, task management, and communication tools for coordinated emergency response."
+      },
+      {
+        "title": "After: Coordination, Communication & Continuity",
+        "description": "Automated business continuity plans and recovery tracking to restore operations quickly and efficiently."
+      }
+    ],
+    "keyCapabilities": "Key Capabilities",
+    "disasterCapabilities": [
+      "AI-Assisted Risk Analysis",
+      "Real-Time Warning System",
+      "Dynamic Emergency Dashboards",
+      "Automated Response Protocols",
+      "Business Continuity Planning",
+      "Recovery Progress Tracking"
+    ],
+    "esgIntegrationFeatures": "ESG Integration Features",
+    "esgFeatures": [
+      "Supplier ESG Assessment",
+      "Automated Compliance Monitoring",
+      "Supply Chain Risk Mapping",
+      "Regulatory Trend Analysis",
+      "ESG Performance Dashboards",
+      "TSRS 1-2 Reporting Integration"
+    ],
+    "esgBadge": "ESG Risk Management",
+    "esgTitle": "ESG + Supply Chain Risk solutions",
+    "esgDescription": "Our ESG solution helps organizations identify environmental and social risks, integrate sustainability into operations, and measure progress toward ESG goals while ensuring supply chain resilience.",
+    "esgPillars": [
+      {
+        "title": "Identify ESG Risks in Supply Chain",
+        "description": "Comprehensive supplier assessments and risk mapping across your entire value chain."
+      },
+      {
+        "title": "Integrate ESG into Strategic Operations",
+        "description": "Embed sustainability considerations into day-to-day business decisions and planning."
+      },
+      {
+        "title": "Monitor and Improve",
+        "description": "Track progress, generate compliance reports, and continuously enhance ESG performance."
+      }
+    ],
+    "foundersTitle": "Meet Our Founders",
+    "foundersSubtitle": "Visionary leaders committed to building a more resilient future",
+    "founders": [
+      { "title": "Founding Partner & Chair" },
+      { "title": "Managing Partner, Disaster Risk & Resilience Manager" },
+      { "title": "Founding Partner, Business Development & Partnerships" },
+      { "title": "Founding Partner, Growth & Customer Success" },
+      { "title": "Project Analyst" }
+    ],
+    "founderLinkedinLabel": "Visit LinkedIn profile of {{name}}"
+  },
+  "disasterPack": {
+    "metaTitle": "Disaster Pack | RE-DI",
+    "heroBadge": "Disaster Risk Management",
+    "heroTitle": "Your Disaster Risk Intelligence Hub",
+    "heroSubtitle": "A comprehensive platform for managing disaster risks with AI-powered analytics, real-time monitoring, and planning.",
+    "bookDemo": "Book a Demo",
+    "learnMore": "Learn more",
+    "pillarsTitle": "Three Pillars of Disaster Risk Management",
+    "pillarsSubtitle": "Our comprehensive approach to building organizational resilience",
+    "pillars": [
+      {
+        "title": "Make Disaster Risks Visible",
+        "description": "We leverage our expertise and AI-driven analysis to identify, assess, and visualize potential risks before they occur—giving you the foresight to act early and mitigate impact."
+      },
+      {
+        "title": "Strengthen Preparedness",
+        "description": "Build robust risk reduction capabilities with customized action plans, training modules, and emergency protocols tailored to your organization's specific needs."
+      },
+      {
+        "title": "Protect People, Sustain Operations",
+        "description": "Ensure the safety of your teams while maintaining critical operations. RE-DI helps you coordinate recovery with care—through role-based continuity plans, real-time tracking, and compassionate post-crisis response."
+      }
+    ],
+    "beforeDisasterTitle": "Before Disaster",
+    "riskReductionTitle": "Risk Reduction",
+    "beforeDisasterDescription": "Our platform empowers organizations to prepare proactively—combining advanced analytics, planning tools, and structured workflows to reduce vulnerability and build resilience before a crisis occurs.",
+    "aiRiskAnalysisTitle": "AI-Assisted Risk Analysis",
+    "aiRiskAnalysisDescription": "Harness machine learning to identify, assess, and prioritize risk across locations, assets, and supply chains—before they escalate into threats.",
+    "riskReductionPlanningTitle": "Risk Reduction Planning",
+    "riskReductionPlanningDescription": "Develop scenario-based action plans tailored to your organization’s risk profile, integrating hazard exposure, resource capacity, and regulatory requirements.",
+    "taskIncidentMonitoringTitle": "Task & Incident Monitoring",
+    "taskIncidentMonitoringDescription": "Assign responsibilities, monitor preparedness tasks, and simulate drills using a centralized task board to ensure everyone knows their role when it matters most.",
+    "afterDisasterTitle": "After Disaster",
+    "communicationCoordinationTitle": "Communication & Coordination",
+    "afterDisasterDescription": "When a disaster strikes, RE-DI helps organizations act swiftly to protect people, maintain control, and coordinate recovery—all in one place.",
+    "checkInSystemTitle": "Check-In System: “Are You Safe?” / “Do You Need Help?”",
+    "checkInSystemDescription": "Empower staff and stakeholders to report their status instantly via mobile—prioritizing human safety in the first minutes of a crisis.",
+    "locationTrackingTitle": "Location-Based Tracking",
+    "locationTrackingDescription": "Visualize the real-time safety status of team members and field assets on a map to guide emergency response and resource allocation.",
+    "incidentCoordinationTitle": "Incident Coordination Panel",
+    "incidentCoordinationDescription": "Streamline post-disaster operations with an integrated control center that supports communications, documentation, and decision-making throughout recovery.",
+    "featuresTitle": "Comprehensive Feature Set",
+    "featuresSubtitle": "Everything you need to manage disaster risks effectively",
+    "features": [
+      {
+        "title": "Disaster Risk Intelligence Dashboard",
+        "description": "Analyze and monitor potential risks through AI-powered assessment tools that identify vulnerabilities in your operations."
+      },
+      {
+        "title": "Real-Time Warning System",
+        "description": "Receive immediate alerts about emerging threats specific to your assets and geographical locations."
+      },
+      {
+        "title": "Custom Action Plans",
+        "description": "Get tailored response protocols based on your organization's structure, assets, and risk profile."
+      },
+      {
+        "title": "Critical Asset & Supplier Planning",
+        "description": "Identify and protect your most important physical assets and supply chain relationships."
+      },
+      {
+        "title": "Simulation-Based Training Modules",
+        "description": "Prepare your team with realistic disaster scenarios and interactive training exercises."
+      },
+      {
+        "title": "Auto-Built Business Continuity Plans",
+        "description": "Generate comprehensive business continuity plans that adapt to evolving situations."
+      }
+    ],
+    "comingSoon": "Coming Soon",
+    "productCatalogTitle": "Product Catalog",
+    "productCatalogSubtitle": "RE-DI solutions are tailored for various building types and facilities",
+    "buildingTypes": [
+      {
+        "title": "Office Buildings",
+        "description": "Comprehensive risk management for corporate office spaces and headquarters."
+      },
+      {
+        "title": "Skyscrapers",
+        "description": "Specialized solutions for high-rise buildings with complex evacuation needs."
+      },
+      {
+        "title": "Factories",
+        "description": "Industrial facility protection with focus on operational continuity."
+      },
+      {
+        "title": "Industrial Facilities",
+        "description": "Risk management for infrastructure and industrial processing plants."
+      },
+      {
+        "title": "Shopping Malls",
+        "description": "Solutions for public commercial spaces with high occupancy."
+      },
+      {
+        "title": "Hotels",
+        "description": "Guest safety and business continuity for hospitality facilities."
+      },
+      {
+        "title": "Hospitals",
+        "description": "Critical facility protection with specialized healthcare continuity planning."
+      },
+      {
+        "title": "Schools",
+        "description": "Safety-focused solutions for educational institutions."
+      }
+    ]
+  },
+  "esgPack": {
+    "metaTitle": "ESG Pack | RE-DI",
+    "heroBadge": "ESG Management",
+    "heroTitle": "ESG Management Hub",
+    "heroSubtitle": "The ESG solution of Redi enables organizations to focus on high-impact sustainability efforts—those that drive measurable business value through cost savings, productivity gains, and risk reduction—while strengthening supply chain resilience and tracking progress toward ESG goals.",
+    "bookDemo": "Book a Demo",
+    "pillarsTitle": "Three Pillars of ESG Management",
+    "pillarsSubtitle": "Our comprehensive approach to building sustainable and resilient organizations",
+    "pillars": [
+      {
+        "title": "Identify ESG Risks in Business Flow",
+        "description": "Uncover potential ESG vulnerabilities across your entire business flow and value chain through comprehensive analysis and risk mapping."
+      },
+      {
+        "title": "Integrate ESG into Strategic Operations and Supply Chain Management",
+        "description": "Embed sustainability considerations into day-to-day decisions and supply chain management to planning to build a resilient and sustainable business model."
+      },
+      {
+        "title": "Measure, Report and Improve",
+        "description": "Track progress, generate compliance reports, and continuously enhance ESG performance with data-driven insights."
+      }
+    ],
+    "dashboardAlt": "ESG management dashboard",
+    "platformCapabilitiesTitle": "Platform Capabilities",
+    "platformCapabilitiesDescription": "Our ESG platform combines advanced analytics with regulatory expertise to help you navigate the complex landscape of sustainability management and reporting.",
+    "aiEsgIntelligenceTitle": "AI-Powered ESG Intelligence",
+    "aiEsgIntelligenceDescription": "Leverage artificial intelligence to analyze ESG performance and identify improvement opportunities.",
+    "performanceDashboardsTitle": "ESG Performance Dashboards",
+    "performanceDashboardsDescription": "Monitor key ESG metrics and track performance against targets and industry benchmarks.",
+    "complianceMonitoringTitle": "Compliance Monitoring & Alerts",
+    "complianceMonitoringDescription": "Stay ahead of regulatory requirements with automated monitoring and timely alerts.",
+    "featuresTitle": "ESG Feature Set ",
+    "featuresSubtitle": "Everything you need to manage ESG performance effectively",
+    "features": [
+      {
+        "title": "ESG Performance Measurement",
+        "description": "Evaluate your suppliers' ESG performance to identify and mitigate potential risks in your supply chain."
+      },
+      {
+        "title": "Automated ESG Scoring & Benchmarking",
+        "description": "Compare your performance against industry peers and standards with automated scoring and benchmarking."
+      },
+      {
+        "title": "Regulatory Compliance Monitoring",
+        "description": "Stay up-to-date with changing regulations and ensure compliance across all jurisdictions."
+      },
+      {
+        "title": "Action Suggestions Based on Policy Trends",
+        "description": "Receive AI-generated recommendations to improve your ESG performance based on emerging policy trends."
+      },
+      {
+        "title": "AI-Generated Insights & Early Warnings",
+        "description": "Get ahead of potential ESG issues with AI-powered insights and early warning signals."
+      },
+      {
+        "title": "TSRS 1-2 Reporting Integration",
+        "description": "Streamline your reporting process with built-in templates and frameworks aligned with TSRS standards."
+      }
+    ]
+  },
+  "resources": {
+    "metaTitle": "Resources | RE-DI",
+    "heroTitle": "Resources & Insights",
+    "heroSubtitle": "Explore our knowledge base, success stories, and industry insights to stay informed about the latest developments in disaster risk management and ESG.",
+    "learnMore": "Learn more",
+    "productCatalogTitle": "Product Catalog",
+    "productCatalogSubtitle": "RE-DI solutions are tailored for various building types and facilities",
+    "buildingTypes": [
+      {
+        "title": "Office Buildings",
+        "description": "Comprehensive risk management for corporate office spaces and headquarters."
+      },
+      {
+        "title": "Skyscrapers",
+        "description": "Specialized solutions for high-rise buildings with complex evacuation needs."
+      },
+      {
+        "title": "Factories",
+        "description": "Industrial facility protection with focus on operational continuity."
+      },
+      {
+        "title": "Industrial Facilities",
+        "description": "Risk management for infrastructure and industrial processing plants."
+      },
+      {
+        "title": "Shopping Malls",
+        "description": "Solutions for public commercial spaces with high occupancy."
+      },
+      {
+        "title": "Hotels",
+        "description": "Guest safety and business continuity for hospitality facilities."
+      },
+      {
+        "title": "Hospitals",
+        "description": "Critical facility protection with specialized healthcare continuity planning."
+      },
+      {
+        "title": "Schools",
+        "description": "Safety-focused solutions for educational institutions."
+      }
+    ],
+    "caseStudiesTitle": "Case Studies",
+    "caseStudiesSubtitle": "Real-world impact of RE-DI solutions across industries",
+    "readCaseStudy": "Read Case Study",
+    "risk": "Risk",
+    "filters": {
+      "allBuildings": "All Buildings",
+      "office": "Office",
+      "factory": "Factory",
+      "hospital": "Hospital",
+      "school": "School",
+      "allIndustries": "All Industries",
+      "manufacturing": "Manufacturing",
+      "healthcare": "Healthcare",
+      "education": "Education",
+      "retail": "Retail",
+      "allLocations": "All Locations",
+      "istanbul": "Istanbul",
+      "izmir": "Izmir",
+      "ankara": "Ankara",
+      "allRiskStatus": "All Risk Status",
+      "high": "High",
+      "moderate": "Moderate",
+      "low": "Low"
+    },
+    "caseStudies": [
+      {
+        "company": "Acme Corp",
+        "field": "Manufacturing",
+        "location": "Istanbul",
+        "risk": "High",
+        "title": "Earthquake Preparedness for Acme Corp",
+        "summary": "How Acme Corp used RE-DI to identify vulnerabilities, implement action plans, and improve disaster readiness across their Istanbul factory campus."
+      },
+      {
+        "company": "Medilife Hospital",
+        "field": "Healthcare",
+        "location": "Izmir",
+        "risk": "Moderate",
+        "title": "Safeguarding Healthcare Operations",
+        "summary": "Medilife Hospital leveraged RE-DI to ensure business continuity and patient safety during regional flood and earthquake events."
+      },
+      {
+        "company": "EduFuture Schools",
+        "field": "Education",
+        "location": "Ankara",
+        "risk": "Low",
+        "title": "Building Resilience in Education",
+        "summary": "EduFuture Schools adopted RE-DI to create tailored emergency plans and conduct regular drills, boosting preparedness for students and staff."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Latest insights, research, and thought leadership from our experts",
+    "readMore": "Read more",
+    "viewAll": "View All Articles",
+    "posts": [
+      {
+        "title": "The Rising Importance of ESG in Supply Chain Management",
+        "excerpt": "How ESG considerations are reshaping supply chain strategies and what organizations can do to adapt.",
+        "category": "ESG",
+        "date": "June 15, 2023"
+      },
+      {
+        "title": "Disaster Preparedness in the Age of Climate Change",
+        "excerpt": "New approaches to disaster risk management in an era of increasing climate-related events.",
+        "category": "Disaster Risk",
+        "date": "May 28, 2023"
+      },
+      {
+        "title": "2024 Regulatory Outlook: ESG Reporting Requirements",
+        "excerpt": "An overview of upcoming changes to ESG reporting frameworks and compliance requirements.",
+        "category": "Compliance",
+        "date": "April 10, 2023"
+      }
+    ]
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Login to your account",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "loginButton": "Login",
+    "loggingIn": "Logging in...",
+    "errors": {
+      "fillFields": "Please fill in both fields.",
+      "invalidCredentials": "Invalid credentials."
+    },
+    "otpTitle": "Enter OTP",
+    "otpSubtitle": "We sent a 6-digit code to your email.",
+    "errorsOtp": {
+      "invalidOtp": "Please enter a valid 6-digit code."
+    }
+  },
+  "chatbot": {
+    "heading": "How can we help you today?",
+    "inputPlaceholder": "Ask me anything...",
+    "sendMessageAria": "Send message",
+    "footer": "Chatbot powered by re-di",
+    "quickLinks": [
+      { "title": "GAP Analysis", "desc": "Build and manage templates" },
+      { "title": "Gap Analysis Test", "desc": "Start your survey" },
+      { "title": "Reports", "desc": "Risk assessments" }
+    ]
+  },
+  "chatbotPage": {
+    "openSidebarAria": "Open sidebar",
+    "closeSidebarAria": "Close sidebar",
+    "newChatAria": "New chat",
+    "settingsAria": "Settings",
+    "settings": "Settings",
+    "logout": "Logout",
+    "viewProfile": "View Profile",
+    "recentChatsTitle": "RECENT CHATS",
+    "recentChats": [
+      "Esg Gaps For Supplier",
+      "Flood Risk In İzmir Facility",
+      "Pending Fire Drill Task"
+    ],
+    "nav": {
+      "dashboard": { "title": "Dashboard", "desc": "Overview & analytics" },
+      "alerts": { "title": "Alerts" },
+      "templates": { "title": "Templates", "desc": "Gap Analysis" },
+      "reports": { "title": "Reports", "desc": "Risk assessments" },
+      "gapTest": { "title": "Gap Analysis Test", "desc": "Start your survey" },
+      "riskMap": { "title": "Risk Map", "desc": "Risk visualisation" }
+    }
+  },
+  "dashboardLayout": {
+    "pageTitles": {
+      "builder": "GAP Template Builder",
+      "reports": "Reports",
+      "assessment": "Assessment",
+      "dashboard": "Dashboard"
+    },
+    "profile": "My Profile",
+    "settings": "Settings",
+    "logout": "Log Out",
+    "helpAria": "Help",
+    "userMenuAria": "User Menu"
+  },
+  "templateSidebar": {
+    "scenario": "Scenario",
+    "scenarioOptions": {
+      "earthquake": "Earthquake",
+      "flood": "Flood",
+      "fire": "Fire"
+    },
+    "templateDetails": "Template Details",
+    "titleLabel": "Title",
+    "defaultTitle": "Earthquake Risk Assessment",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Add a description for this template...",
+    "categoryGroupLabel": "Category Group",
+    "categoryOptions": {
+      "preEarthquake": "Pre-Earthquake",
+      "postEarthquake": "Post-Earthquake"
+    },
+    "tags": "Tags",
+    "addTagButton": "+ Add Tag",
+    "addTagModalTitle": "Add Tag",
+    "tagTitleLabel": "Tag Title",
+    "tagTitlePlaceholder": "Enter tag name",
+    "cancelButton": "Cancel",
+    "removeTagAria": "Remove {{tag}}",
+    "closeModalAria": "Close modal",
+    "defaultTags": ["Earthquake", "Risk Assessment"]
+  },
+  "templateBuilder": {
+    "header": "Pre-Earthquake Risk Assessment",
+    "saveDraft": "Save Draft",
+    "preview": "Preview",
+    "publishTemplate": "Publish Template",
+    "publishSuccessTitle": "Template Published!",
+    "publishSuccessDesc": "Your assessment template has been published successfully. You can start using it right away in the chatbot or assessments.",
+    "goToChatbot": "Go to Chatbot Now",
+    "redirectNote": "You will be redirected automatically.",
+    "editQuestion": "Edit Question",
+    "addQuestion": "Add Question",
+    "questionTextLabel": "Question Text *",
+    "questionTypeLabel": "Question Type",
+    "shortText": "Short Text",
+    "ratingScale": "Rating Scale",
+    "yesNo": "Yes/No",
+    "checkboxList": "Checkbox List",
+    "requiredQuestion": "Required question",
+    "questionPreview": "Question Preview",
+    "cancel": "Cancel",
+    "saveQuestion": "Save Question",
+    "addCategoryTitle": "Add New Category",
+    "themeTitleLabel": "Theme Title",
+    "categoryHelp": "Categories help organize your assessment questions into logical groups.",
+    "addCategory": "Add Category"
+  },
+  "assessmentSidebar": {
+    "overallProgress": "Overall Progress",
+    "preEarthquake": "Pre-Earthquake",
+    "postEarthquake": "Post-Earthquake",
+    "structuralPreparations": "Structural Preparations",
+    "nonStructuralPreparations": "Non-Structural Preparations",
+    "earlyWarningSystem": "Early Warning System and Plans",
+    "drillsAndTraining": "Drills and Training",
+    "interventionInfrastructure": "Intervention Infrastructure",
+    "shelterAndAssembly": "Shelter and Assembly Areas",
+    "disasterLogistics": "Disaster Logistics"
+  },
+  "assessment": {
+    "demoTitle": "Pre-Earthquake Risk Assessment",
+    "structuralPreparations": "Structural Preparations",
+    "nonStructuralPreparations": "Non-Structural Preparations",
+    "earlyWarningSystem": "Early Warning System and Plans",
+    "drillsAndTraining": "Drills and Training",
+    "q1": "Has a geotechnical (soil) survey been conducted for the area where the business is located, and are the results available?",
+    "q2": "What is the soil type? (Check if a report is available)",
+    "q3": "Has a liquefaction analysis been performed as part of the geotechnical survey?",
+    "q4": "Have any local geological risks been identified?",
+    "q5": "Has a seismic risk analysis been conducted in the past?",
+    "q6": "Are there any seismic performance test reports (earthquake resistance reports) for the buildings?",
+    "q7": "Are there any visible cracks, crushing, concrete spalling, or deformation in the columns or beams of the buildings?",
+    "q8": "Are there any issues such as moisture, dampness, or water leakage observed in the basement floors of the building?",
+    "q9": "Are there seismic isolators in the buildings?",
+    "q10": "Is there a seismic sensor system in the buildings that can detect and record earthquake movements?",
+    "q11": "Is there a locking or barrier system to secure wheeled or tracked movable equipment that poses a risk of toppling or colliding during an earthquake?",
+    "q12": "Have large and heavy materials been placed on the lower levels of shelving systems to reduce the risk of toppling and falling during an earthquake?",
+    "q13": "Has an inventory been created and assessed for critical business processes, production lines, or machines that are at high risk of being directly affected by earthquake shaking?",
+    "q14": "Are there predefined procedures for stopping or slowing down critical machines and business processes that are at risk of damage during an earthquake?",
+    "q15": "Has an early warning system (EWS) been installed and is it actively operating to detect a potential earthquake before the main tremor and alert systems?",
+    "q16": "Does the business have a written and approved Earthquake Response Plan that outlines intervention steps to be taken during and after an earthquake?",
+    "q17": "Have scenario-based action plans been prepared for earthquakes occurring at different times (e.g., working hours, night, travel, public holidays, etc.)?",
+    "q18": "When was the last earthquake drill conducted at the business?",
+    "q19": "During the most recent earthquake drill or emergency evacuation, were there any delays, malfunctions, or safety issues, and were these recorded?",
+    "q20": "For employees requiring special policies during disasters and emergencies (e.g., pregnant, disabled, elderly, or with chronic illnesses), have accompanying persons been preassigned, designated, and informed?",
+    "q21": "Have all employees received training to develop individual awareness and safe behavior skills related to earthquakes and other disaster types?",
+    "q22": "In accordance with Occupational Health and Safety Law No. 6331, is there a sufficient number of certified first aiders according to the number of employees?",
+    "noTemplate": "No template published yet.",
+    "submittedTitle": "Assessment Submitted!",
+    "submittedDesc": "Thank you for completing the assessment. We will analyze your responses and get back to you soon.",
+    "goToChatbot": "Go to Chatbot Now",
+    "redirectNote": "You will be redirected automatically.",
+    "star": "star",
+    "yes": "Yes",
+    "no": "No",
+    "selectAllThatApply": "Select all that apply",
+    "option": "Option {{number}}",
+    "yourAnswer": "Your answer...",
+    "back": "Back",
+    "questionOf": "Question {{current}} of {{total}}",
+    "closeInfo": "Close info",
+    "infoBox": "This assessment helps gather critical information about earthquake impact and response needs. Please complete all required questions to the best of your knowledge.",
+    "previous": "Previous",
+    "continue": "Continue",
+    "submitAssessment": "Submit Assessment",
+    "exitModal": {
+      "title": "Exit Assessment?",
+      "message": "Are you sure you want to exit? Your progress will be saved, but you'll need to start over when you return.",
+      "cancel": "Cancel",
+      "exit": "Exit Assessment"
+    }
+  },
+  "reports": {
+    "header": {
+      "title": "Earthquake GAP Analysis Dashboard",
+      "location": "Location: X Facility – Office & Production • Date: Jun 10 2025",
+      "refresh": "Refresh",
+      "export": "Export"
+    },
+    "summary": {
+      "title": "Executive Summary",
+      "body": "Critical improvement areas have been identified in the organisation's earthquake preparedness. Structural risk analyses are outdated, early warning systems have not been tested, and equipment anchoring is inadequate. Team awareness is moderate. Emergency response plans require revision."
+    },
+    "map": {
+      "title": "Earthquake Risk Map"
+    },
+    "metrics": {
+      "overallScore": "Overall Score",
+      "actionPlanStatus": "Action Plan Status",
+      "completed": "Completed",
+      "active": "Active",
+      "pending": "Pending",
+      "overallPreparedness": "Overall Preparedness"
+    },
+    "radar": {
+      "title": "Earthquake Preparedness Breakdown",
+      "earlyWarning": "Early Warning Systems & Plans",
+      "drillsTraining": "Drills & Training",
+      "disasterLogistics": "Disaster Logistics",
+      "structuralPreparedness": "Structural Preparedness",
+      "nonStructuralPreparedness": "Non-Structural Preparedness",
+      "preparednessScore": "Preparedness Score"
+    },
+    "purpose": {
+      "title": "Purpose",
+      "body": "Identify gaps between current and ideal earthquake-readiness states, highlight improvement areas, and provide the basis for actionable plans."
+    },
+    "methodology": {
+      "title": "Methodology",
+      "standards": "Reference Standards: ISO 45001, ISO 22301, NFPA 1660, AFAD Earthquake Management",
+      "inspection": "On-site inspection, document analysis, checklists"
+    },
+    "actionPlan": {
+      "title": "Action Plan",
+      "actionTitle": "Action Title",
+      "responsible": "Responsible",
+      "targetDate": "Target Date",
+      "status": "Status",
+      "updateStructural": "Update Structural Risk Analyses",
+      "anchoringEquipment": "Anchoring of Critical Equipment",
+      "testEarlyWarning": "Test Early Warning System",
+      "revisePlans": "Revise Emergency Plans",
+      "updateInventories": "Update Material Inventories",
+      "awarenessWorkshop": "Awareness Workshop",
+      "facilityEng": "Facility Eng.",
+      "operations": "Operations",
+      "itSecurity": "IT & Security",
+      "hsse": "HSSE",
+      "logistics": "Logistics",
+      "hr": "HR",
+      "completed": "Completed",
+      "active": "Active",
+      "pending": "Pending"
+    },
+    "managerNote": {
+      "title": "Manager Comment",
+      "body": "Current awareness is weak, but existing technical systems provide great opportunity. If combined with a communication strategy, tracking via Re-Di will be highly effective.",
+      "footer": "— Disaster Manager, 10 Jun 2025"
+    }
+  },
+  "earthquakeMap": {
+    "alt": "Earthquake Risk Map",
+    "viewCompanyInfo": "View company information",
+    "close": "Close",
+    "type": "Type",
+    "age": "Age",
+    "years": "years",
+    "riskLevel": {
+      "label": "Risk Level",
+      "high": "High",
+      "moderate": "Moderate",
+      "low": "Low",
+      "veryLow": "Very Low"
+    },
+    "ground": "ground",
+    "kmToFault": "km to fault line",
+    "flood": "Flood",
+    "fire": "Fire",
+    "meteorological": "Meteorological",
+    "category": {
+      "label": "Category",
+      "company": "Company Asset",
+      "supplier": "Supplier Facility",
+      "employee": "Employee Residence"
+    },
+    "recommendation": "Recommendation",
+    "openInGoogleMaps": "Open in Google Maps",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out"
+  },
+  "riskMap": {
+    "filters": {
+      "title": "Filters",
+      "all": "All",
+      "company": "Company",
+      "supplier": "Supplier",
+      "employee": "Employee",
+      "scenario": "Scenario",
+      "earthquakeScenario": "Earthquake Scenario",
+      "riskLevels": "Risk Levels",
+      "high": "High (75-100)",
+      "moderate": "Moderate (50-75)",
+      "low": "Low (25-50)",
+      "veryLow": "Very Low (0-25)"
+    },
+    "map": {
+      "failed": "Failed to load Google Maps",
+      "loading": "Loading map..."
+    },
+    "info": {
+      "type": "Type",
+      "age": "Age",
+      "years": "years",
+      "riskLevel": "Risk Level",
+      "high": "High",
+      "moderate": "Moderate",
+      "low": "Low",
+      "veryLow": "Very Low",
+      "category": "Category",
+      "companyAsset": "Company Asset",
+      "supplierFacility": "Supplier Facility",
+      "employeeResidence": "Employee Residence",
+      "recommendation": "Recommendation",
+      "openInGoogleMaps": "Open in Google Maps",
+      "scenario": "• scenario"
+    },
+    "pageTitle": "Risk Map"
+  }
+}

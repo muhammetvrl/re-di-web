@@ -1,4 +1,4 @@
-import React, { useRef, useState, useEffect } from 'react';
+import { useRef, useState, useEffect, useMemo } from 'react';
 import { Badge } from 'primereact/badge';
 import { Menu } from 'primereact/menu';
 import type { Menu as MenuPrimeReact } from 'primereact/menu';
@@ -244,103 +244,106 @@ const CrisisAlertPage = () => {
   };
 
   // Simplified map data for Echarts (using placeholder polygons)
-  const usaMapGeoJSON = {
-    type: 'FeatureCollection',
-    features: [
-      {
-        type: 'Feature',
-        id: 'West Region', // Use the region name as ID
-        properties: { name: 'West Region' },
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [0, 0],
-              [0, 10],
-              [10, 10],
-              [10, 0],
-              [0, 0],
+  const usaMapGeoJSON = useMemo(
+    () => ({
+      type: 'FeatureCollection',
+      features: [
+        {
+          type: 'Feature',
+          id: 'West Region', // Use the region name as ID
+          properties: { name: 'West Region' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [0, 0],
+                [0, 10],
+                [10, 10],
+                [10, 0],
+                [0, 0],
+              ],
             ],
-          ],
+          },
         },
-      },
-      {
-        type: 'Feature',
-        id: 'East Region', // Use the region name as ID
-        properties: { name: 'East Region' },
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [20, 0],
-              [20, 10],
-              [30, 10],
-              [30, 0],
-              [20, 0],
+        {
+          type: 'Feature',
+          id: 'East Region', // Use the region name as ID
+          properties: { name: 'East Region' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [20, 0],
+                [20, 10],
+                [30, 10],
+                [30, 0],
+                [20, 0],
+              ],
             ],
-          ],
+          },
         },
-      },
-      {
-        type: 'Feature',
-        id: 'Central Region', // Use the region name as ID
-        properties: { name: 'Central Region' },
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [10, 0],
-              [10, 10],
-              [20, 10],
-              [20, 0],
-              [10, 0],
+        {
+          type: 'Feature',
+          id: 'Central Region', // Use the region name as ID
+          properties: { name: 'Central Region' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [10, 0],
+                [10, 10],
+                [20, 10],
+                [20, 0],
+                [10, 0],
+              ],
             ],
-          ],
+          },
         },
-      },
-      {
-        type: 'Feature',
-        id: 'North Region', // Use the region name as ID
-        properties: { name: 'North Region' },
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [10, 10],
-              [10, 20],
-              [20, 20],
-              [20, 10],
-              [10, 10],
+        {
+          type: 'Feature',
+          id: 'North Region', // Use the region name as ID
+          properties: { name: 'North Region' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [10, 10],
+                [10, 20],
+                [20, 20],
+                [20, 10],
+                [10, 10],
+              ],
             ],
-          ],
+          },
         },
-      },
-      {
-        type: 'Feature',
-        id: 'South Region', // Use the region name as ID
-        properties: { name: 'South Region' },
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [10, -10],
-              [10, 0],
-              [20, 0],
-              [20, -10],
-              [10, -10],
+        {
+          type: 'Feature',
+          id: 'South Region', // Use the region name as ID
+          properties: { name: 'South Region' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [
+              [
+                [10, -10],
+                [10, 0],
+                [20, 0],
+                [20, -10],
+                [10, -10],
+              ],
             ],
-          ],
+          },
         },
-      },
-    ],
-  };
+      ],
+    }),
+    [],
+  );
 
   // Register the map data
   useEffect(() => {
     // @ts-expect-error: Echarts type definition might not be perfectly aligned with the GeoJSON object structure
     echarts.registerMap('USA', usaMapGeoJSON);
     setIsMapRegistered(true);
-  }, []); // Register map once on mount
+  }, [usaMapGeoJSON]); // Register map once on mount
 
   return (
     <div className='min-h-screen bg-gray-100'>
@@ -396,7 +399,7 @@ const CrisisAlertPage = () => {
       <main className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8'>
         {/* Dashboard Stats */}
         <div className='grid grid-cols-1 md:grid-cols-3 gap-6 mb-8'>
-          <div className='bg-white rounded-lg shadow p-6'>
+          <div className='bg-white rounded-lg shadow p-6 border-t border-gray-200'>
             <div className='flex items-center'>
               <div className='p-3 rounded-full bg-blue-100 mr-4'>
                 <i className='pi pi-send text-blue-500 text-xl'></i>
@@ -418,7 +421,7 @@ const CrisisAlertPage = () => {
               </div>
             </div>
           </div>
-          <div className='bg-white rounded-lg shadow p-6'>
+          <div className='bg-white rounded-lg shadow p-6 border-t border-gray-200'>
             <div className='flex items-center'>
               <div className='p-3 rounded-full bg-green-100 mr-4'>
                 <i className='pi pi-check-circle text-green-500 text-xl'></i>
@@ -440,7 +443,7 @@ const CrisisAlertPage = () => {
               </div>
             </div>
           </div>
-          <div className='bg-white rounded-lg shadow p-6'>
+          <div className='bg-white rounded-lg shadow p-6 border-t border-gray-200'>
             <div className='flex items-center'>
               <div className='p-3 rounded-full bg-purple-100 mr-4'>
                 <i className='pi pi-eye text-purple-500 text-xl'></i>
@@ -467,7 +470,7 @@ const CrisisAlertPage = () => {
         {/* Filters and Recent Alerts */}
         <div className='grid grid-cols-1 md:grid-cols-3 gap-6'>
           {/* Filters */}
-          <div className='md:col-span-1 md:row-span-2 bg-white rounded-lg shadow p-6 '>
+          <div className='md:col-span-1 md:row-span-2 bg-white rounded-lg shadow p-6 border-t border-gray-200'>
             <h2 className='text-xl font-semibold text-gray-800 mb-4'>Filters</h2>
             <div className='space-y-4'>
               {/* Region Filter */}
@@ -727,7 +730,7 @@ const CrisisAlertPage = () => {
             </div>
           </div>
           {/* Geographic Distribution */}
-          <div className='md:col-span-2 md:col-start-2 mt-6 bg-white rounded-lg shadow p-6'>
+          <div className='md:col-span-2 md:col-start-2 mt-6 bg-white rounded-lg shadow p-6 border-t border-gray-200'>
             <h2 className='text-xl font-semibold text-gray-800 mb-4'>Geographic Distribution</h2>
             {/* Echarts Map Component */}
             {isMapRegistered ? (

@@ -12,56 +12,76 @@ export default {
         '2xl': '6rem',
       },
       screens: {
+        ms: '320px', // mobile small
+        mm: '375px', // mobile medium
+        mlg: '425px', // mobile large
         sm: '640px',
         md: '768px',
         lg: '1024px',
         xl: '1280px',
-        '2xl': '1440px',
+        '2xl': '1536px',
+        'max-ms': { max: '319px' },
+        'max-mm': { max: '374px' },
+        'max-ml': { max: '424px' },
+        'max-sm': { max: '639px' },
+        'max-md': { max: '767px' },
+        'max-lg': { max: '1023px' },
+        'max-xl': { max: '1279px' },
+        'max-2xl': { max: '1535px' },
       },
     },
     extend: {
+      fontFamily: {
+        raleway: ['Raleway', 'sans-serif'],
+        roboto: ['Roboto', 'sans-serif'],
+      },
       colors: {
         primary: {
-          50: '#eaf1ff',
-          100: '#d4e2ff',
-          200: '#a8c4ff',
-          300: '#7ba6ff',
-          400: '#4f88ff',
-          500: '#236aff',
-          600: '#1a54cc',
-          700: '#133e99',
-          800: '#0c2966',
-          900: '#061433',
+          blue: '#2523e3',
+          red: '#96271c',
+          DEFAULT: '#2523e3',
         },
-        secondary: {
-          50: '#f1f5fa',
-          100: '#e2eaf5',
-          200: '#b6c8e2',
-          300: '#8ba6cf',
-          400: '#5f84bc',
-          500: '#3452a3',
-          600: '#2a4282',
-          700: '#1f3162',
-          800: '#152141',
-          900: '#0a1021',
+        accent: {
+          blue: '#aecbe3',
+          DEFAULT: '#aecbe3',
         },
-        neutral: {
-          50: '#f8fafc',
-          100: '#f1f5f9',
-          200: '#e2e8f0',
-          300: '#cbd5e1',
-          400: '#94a3b8',
-          500: '#64748b',
-          600: '#475569',
-          700: '#334155',
-          800: '#1e293b',
-          900: '#0f172a',
+        gray: {
+          50: '#f9fafb',
+          100: '#f3f4f6',
+          200: '#e5e7eb',
+          300: '#d1d5db',
+          400: '#9ca3af',
+          500: '#6b7280',
+          600: '#4b5563',
+          700: '#374151',
+          800: '#1f2937',
+          900: '#111827',
         },
-        brand: '#05012B',
-        accent: '#FF3062',
+        status: {
+          success: '#10b981',
+          warning: '#f59e0b',
+          error: '#ef4444',
+        },
       },
-      fontFamily: {
-        sans: ['Inter', 'sans-serif'],
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'slide-up': 'slideUp 0.5s ease-out',
+        'slide-down': 'slideDown 0.5s ease-out',
+        'spin-slow': 'spin 20s linear infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: 0 },
+          '100%': { opacity: 1 },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: 0 },
+          '100%': { transform: 'translateY(0)', opacity: 1 },
+        },
+        slideDown: {
+          '0%': { transform: 'translateY(-20px)', opacity: 0 },
+          '100%': { transform: 'translateY(0)', opacity: 1 },
+        },
       },
       fontWeight: {
         extrabold: '800',
@@ -74,9 +94,6 @@ export default {
       boxShadow: {
         blue: '0 4px 24px 0 rgba(59,130,246,0.15)',
         card: '0 2px 16px 0 rgba(30,41,59,0.08)',
-      },
-      animation: {
-        'spin-slow': 'spin 20s linear infinite',
       },
     },
   },

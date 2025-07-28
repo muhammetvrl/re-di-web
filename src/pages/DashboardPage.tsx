@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Badge } from 'primereact/badge';
 import { Chart } from 'primereact/chart';
 
@@ -202,7 +202,7 @@ const DashboardPage = () => {
         {/* Key Metrics */}
         <div className='grid grid-cols-1 md:grid-cols-3 gap-6 mb-6'>
           {/* Risk Score */}
-          <div className='bg-white rounded-lg p-6 shadow-sm'>
+          <div className='bg-white rounded-lg p-6 shadow-sm border-t border-gray-200'>
             <div className='flex justify-between items-start mb-4'>
               <h2 className='text-gray-600 font-medium'>Risk Score</h2>
               <span className='text-xs text-gray-500'>Today</span>
@@ -223,7 +223,7 @@ const DashboardPage = () => {
           </div>
 
           {/* Active Alerts */}
-          <div className='bg-white rounded-lg p-6 shadow-sm'>
+          <div className='bg-white rounded-lg p-6 shadow-sm border-t border-gray-200'>
             <div className='flex justify-between items-start mb-4'>
               <h2 className='text-gray-600 font-medium'>Active Alerts</h2>
               <span className='text-xs text-gray-500'>Last 24h</span>
@@ -245,7 +245,7 @@ const DashboardPage = () => {
           </div>
 
           {/* Response Readiness */}
-          <div className='bg-white rounded-lg p-6 shadow-sm'>
+          <div className='bg-white rounded-lg p-6 shadow-sm border-t border-gray-200'>
             <div className='flex justify-between items-start mb-4'>
               <h2 className='text-gray-600 font-medium'>Response Readiness</h2>
               <span className='text-xs text-gray-500'>Current</span>
@@ -270,7 +270,7 @@ const DashboardPage = () => {
           {/* Risk Trend Analysis and Department Risk Levels */}
           <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
             {/* Risk Trend Analysis */}
-            <div className='bg-white rounded-lg p-6 shadow-sm'>
+            <div className='bg-white rounded-lg p-6 shadow-sm border-t border-gray-200'>
               <div className='flex justify-between items-center mb-6'>
                 <h2 className='text-xl font-semibold text-gray-800'>Risk Trend Analysis</h2>
                 <div className='flex bg-gray-100 rounded-full p-1'>

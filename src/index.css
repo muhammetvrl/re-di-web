@@ -74,3 +74,107 @@
     transform: translateX(-50%);
   }
 }
+
+/* OTP Section Animation for react-transition-group */
+.otp-fade-enter {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+}
+.otp-fade-enter-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 400ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 400ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.otp-fade-exit {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.otp-fade-exit-active {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+  transition:
+    opacity 400ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 400ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.p-inputotp-input {
+  border: 1px solid #d1d5db !important; /* Tailwind gray-300 */
+  border-radius: 5px;
+  background: #fff;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+/* Error shake animation for login card */
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(8px);
+  }
+  60% {
+    transform: translateX(-8px);
+  }
+  80% {
+    transform: translateX(8px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.login-card-shake {
+  animation: shake 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Card hover shadow/glow */
+.login-card {
+  transition:
+    box-shadow 0.3s,
+    box-shadow 0.3s,
+    border 0.3s;
+  box-shadow: 0 4px 32px 0 rgba(59, 130, 246, 0.08);
+}
+.login-card:hover {
+  box-shadow:
+    0 8px 48px 0 rgba(59, 130, 246, 0.16),
+    0 0 0 2px #3b82f6;
+}
+
+/* Input focus/hover */
+.p-inputotp-input,
+.login-input {
+  border: 1.5px solid #d1d5db !important;
+  border-radius: 5px;
+  background: #fff;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.p-inputotp-input:focus,
+.login-input:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px #bae6fd;
+  outline: none;
+  transform: scale(1.04);
+}
+
+/* Button hover effect */
+button.bg-primary-blue:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 2px 16px 0 #3b82f6cc;
+}
+
+/* Microcopy style */
+.login-microcopy {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+}
