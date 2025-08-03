@@ -36,6 +36,22 @@ export default {
         roboto: ['Roboto', 'sans-serif'],
       },
       colors: {
+        blue: '#2523E3',
+        lightBlue: '#0FBCF9',
+        gray: '#808E9B',
+        green: '#808E9B',
+        mint: '#808E9B',
+        orange: '#FFA801',
+        pink: '#F53B57',
+        red: '#FF3F34',
+        yellow: '#FFD32A',
+        primaryLabel: '#000000',
+        secondaryLabel: '#999999',
+        tertiaryLabel: '#BFBFBF',
+        quaternaryLabel: '#D9D9D9',
+        background: '#FFFFFF',
+        secondaryBackground: '#F2F2F7',
+        tertiaryBackground: '#FFFFFF',
         primary: {
           blue: '#2523e3',
           red: '#96271c',
@@ -90,12 +106,34 @@ export default {
       borderRadius: {
         button: '0.75rem',
         '2xl': '1.5rem',
+        card: '20px',
+      },
+      padding: {
+        card: '1.5rem', // 24px iç padding
       },
       boxShadow: {
         blue: '0 4px 24px 0 rgba(59,130,246,0.15)',
-        card: '0 2px 16px 0 rgba(30,41,59,0.08)',
+        card: [
+          '0px 0px 0px 1px rgba(0, 0, 0, 0.06)',
+          '0px 1px 1px -0.5px rgba(0, 0, 0, 0.06)',
+          '0px 3px 3px -1.5px rgba(0, 0, 0, 0.06)',
+          '0px 6px 6px -3px rgba(0, 0, 0, 0.06)',
+          '0px 12px 12px -6px rgba(0, 0, 0, 0.06)',
+          '0px 24px 24px -12px rgba(0, 0, 0, 0.06)',
+        ].join(', '),
       },
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addComponents, theme }) {
+      addComponents({
+        '.card': {
+          borderRadius: theme('borderRadius.card'),
+          padding: theme('padding.card'),
+          boxShadow: theme('boxShadow.card'),
+          backgroundColor: '#fff',
+        },
+      });
+    },
+  ],
 };

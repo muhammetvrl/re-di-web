@@ -22,6 +22,9 @@
     "@fortawesome/react-fontawesome": "^0.2.2",
     "@react-google-maps/api": "^2.20.7",
     "@reduxjs/toolkit": "^2.6.1",
+    "@thalesrc/extra-ts-types": "^1.2.0",
+    "@thalesrc/js-utils": "^3.3.1",
+    "@thalesrc/react-utils": "^1.10.2",
     "@types/react-redux": "^7.1.34",
     "chart.js": "^4.4.9",
     "echarts": "^5.6.0",
@@ -38,7 +41,8 @@
     "react-dom": "18.3.1",
     "react-i18next": "^15.4.1",
     "react-redux": "^9.2.0",
-    "react-router-dom": "6.22.3"
+    "react-router-dom": "6.22.3",
+    "react-transition-group": "^4.4.5"
   },
   "devDependencies": {
     "@cypress/react": "^9.0.1",
