@@ -20,7 +20,7 @@ i18n
     },
     // lng: 'en',
     fallbackLng: 'en',
-    debug: process.env.NODE_ENV === 'development',
+    debug: !import.meta.env.PROD,
     interpolation: {
       escapeValue: false,
     },

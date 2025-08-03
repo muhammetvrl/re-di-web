@@ -91,3 +91,6 @@ Thumbs.db
 *.p7s
 *.cer
 *.crl
+
+# Cursor
+.cursor
