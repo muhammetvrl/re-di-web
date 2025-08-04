@@ -488,11 +488,12 @@
       "fillFields": "Lütfen her iki alanı da doldurun.",
       "invalidCredentials": "Geçersiz bilgiler."
     },
-    "otpTitle": "OTP Kodunu Girin",
-    "otpSubtitle": "E-posta adresinize 6 haneli bir kod gönderdik.",
+    "otpTitle": "Doğrulama Kodunu Girin",
+    "otpSubtitle": "{{email}} adresinize bir kod gönderdik.",
     "errorsOtp": {
       "invalidOtp": "Lütfen geçerli 6 haneli bir kod girin."
-    }
+    },
+    "resendCode": "Kodu yeniden gönder"
   },
   "chatbot": {
     "heading": "Size bugün nasıl yardımcı olabiliriz?",

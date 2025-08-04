@@ -484,7 +484,7 @@
   "login": {
     "title": "Welcome Back",
     "subtitle": "Login to your account",
-    "emailLabel": "Email",
+    "emailLabel": "Email Address",
     "emailPlaceholder": "you@example.com",
     "passwordLabel": "Password",
     "passwordPlaceholder": "••••••••",
@@ -494,11 +494,12 @@
       "fillFields": "Please fill in both fields.",
       "invalidCredentials": "Invalid credentials."
     },
-    "otpTitle": "Enter OTP",
-    "otpSubtitle": "We sent a 6-digit code to your email.",
+    "otpTitle": "Enter verification code",
+    "otpSubtitle": "We've sent a code to {{email}}",
     "errorsOtp": {
       "invalidOtp": "Please enter a valid 6-digit code."
-    }
+    },
+    "resendCode": "Resend code in"
   },
   "chatbot": {
     "heading": "How can we help you today?",
