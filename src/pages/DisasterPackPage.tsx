@@ -351,7 +351,6 @@ const DisasterPackPage = () => {
             description={t('disasterPack.features.1.description')}
             delay={2}
             comingSoon={t('disasterPack.comingSoon')}
-            opacity={0.5}
           />
           <FeatureCard
             icon={ClipboardList}

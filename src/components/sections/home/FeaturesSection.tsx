@@ -78,7 +78,6 @@ const FeaturesSection = () => {
             description={feature.description}
             comingSoon={feature.comingSoon}
             delay={index}
-            opacity={feature.opacity}
           />
         ))}
       </motion.div>
